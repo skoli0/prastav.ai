@@ -498,8 +498,77 @@ a.lk:hover{text-decoration:underline}
 .tl i.d.p{background:var(--line);border-color:var(--soft)}
 .tl i.d.a{background:var(--acc);border-color:var(--acc-soft)}
 .tl i.d.r{background:var(--bad);border-color:var(--bad-soft)}
-.agc{display:grid;gap:12px;padding:16px}
-.agc .top2{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
+.agc{display:flex;flex-direction:column;gap:12px;padding:16px}
+.agh{display:grid;grid-template-columns:36px minmax(0,1fr);gap:10px;align-items:center}
+.agm{display:flex;align-items:center;gap:6px;margin-top:3px;white-space:nowrap}
+.agh h3{font-size:14px;line-height:1.25;margin:0}
+.agd{margin:0;font-size:12.5px;color:var(--muted);line-height:1.5;min-height:3.75em}
+.agt{font-size:12.5px;line-height:1.45;min-height:2.9em}
+.agt .mut{display:block;font-size:11px;margin-bottom:1px}
+.acts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-top:auto}
+.acts button{justify-content:center}
+.ng{display:grid;gap:2px}
+.ng+.ng{margin-top:10px}
+.nh{font-size:11px;font-weight:600;color:#6b778c;padding:2px 10px 4px;white-space:nowrap}
+.app.col .nh{display:none}
+.app.col .ng+.ng{border-top:1px solid #ffffff14;padding-top:8px;margin-top:8px}
+.pipew{container-type:inline-size}
+.pipe{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.pst .b{white-space:normal;text-align:left}
+.pst{position:relative;display:grid;gap:7px;align-content:start;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--panel);text-decoration:none;color:inherit;cursor:pointer;transition:border-color .15s,background .15s}
+.pst:hover{border-color:var(--acc);background:var(--acc-soft)}
+.pst-t{display:flex;gap:6px;align-items:flex-start;font-size:12px;color:var(--muted);min-height:2.7em;line-height:1.35}
+.pst-t .i{width:14px;height:14px;flex:none;margin-top:1px}
+.pst b{font-size:24px;font-variant-numeric:tabular-nums;line-height:1}
+.pst-w{font-size:11.5px;color:var(--bad);display:flex;gap:4px;align-items:flex-start;line-height:1.35}
+.pst-w .i{width:12px;height:12px;flex:none;margin-top:1px}
+.pst-w.ok{color:var(--ok)}
+.pst::after{display:none}
+@container (min-width:1040px){.pipe{grid-template-columns:repeat(7,minmax(0,1fr));gap:12px}.pst:not(:last-child)::after{display:block}}
+.pst:not(:last-child)::after{content:"";position:absolute;right:-9px;top:50%;width:6px;height:6px;border-top:2px solid var(--muted);border-right:2px solid var(--muted);transform:translateY(-50%) rotate(45deg);opacity:.5}
+@media(max-width:600px){.pipe{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.repw{display:grid;gap:12px}
+.replist{display:flex;gap:6px;overflow-x:auto;padding:4px;background:var(--panel);border:1px solid var(--line);border-radius:12px;scrollbar-width:thin}
+.repi{display:inline-flex;align-items:center;gap:7px;white-space:nowrap;padding:8px 13px;border-radius:8px;border:1px solid transparent;background:transparent;font-size:13px;font-weight:500;color:var(--muted);flex:none;min-height:0}
+.repi:hover{background:var(--bg);color:var(--ink)}
+.repi .i{width:15px;height:15px}
+.repi.on{background:var(--acc-soft);border-color:var(--acc);color:var(--ink)}
+.repi.on .i{color:var(--acc)}
+.rx{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:26px;align-items:start}
+.rx>div{display:grid;gap:20px;align-content:start}
+@media(max-width:1100px){.rx{grid-template-columns:minmax(0,1fr)}}
+.rnarr{background:var(--bg);border-radius:10px;padding:14px 16px}
+.rnarr p:last-child{margin-bottom:0}
+.ract.c{padding:10px 0;gap:10px}
+.ract.c .grow button{margin-top:4px;border:0;background:none;padding:0;min-height:0;color:var(--acc);font-weight:600;font-size:12.5px;box-shadow:none}
+.ract.c .grow button:hover{text-decoration:underline}
+.rdh{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;padding:18px 22px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.rdh h2{font-size:22px;margin:4px 0 0;letter-spacing:-.01em}
+.rdb{padding:20px 22px 24px;display:grid;gap:22px}
+.rk{display:grid;grid-template-columns:repeat(auto-fit,minmax(122px,1fr));gap:10px}
+.rk div{border:1px solid var(--line);border-radius:10px;padding:10px 12px}
+.rk small{display:block;font-size:11.5px;color:var(--muted)}
+.rk b{display:block;font-size:20px;font-variant-numeric:tabular-nums;margin-top:2px}
+.rk span{display:block;font-size:11.5px;color:var(--muted)}
+.rk .hot b{color:var(--acc)}
+.rsec h3{font-size:15px;margin:0 0 10px;font-weight:600}
+.rnarr p{margin:0 0 6px;font-size:14px;line-height:1.6}
+.ract{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid var(--line)}
+.ract>.b{flex:none;margin-top:1px;min-width:74px;justify-content:center}
+.ract>button{flex:none}
+.ract .grow button{margin-top:8px}
+.ract:last-child{border-bottom:0}
+.ract .grow{flex:1;min-width:0}
+.ract .grow b{font-weight:600;font-size:13.5px}
+.rimp{text-align:right;flex:none;max-width:130px}
+.rimp b{display:block;font-variant-numeric:tabular-nums}
+.rimp small{color:var(--muted);font-size:11px}
+.sbar{display:grid;grid-template-columns:230px minmax(0,1fr) 90px;gap:12px;align-items:center;font-size:13px;padding:5px 0}
+.sbar b{text-align:right;font-weight:600}
+.sbar.hot .bar i{background:var(--bad)}
+@media(max-width:640px){.ract{flex-wrap:wrap}.rimp{text-align:left;max-width:none;padding-left:0}.sbar{grid-template-columns:minmax(0,1fr) auto}.sbar .bar{grid-column:1/-1;grid-row:2}}
+.fuq td{vertical-align:top}
+@media print{body.pr-rep .rdoc,body.pr-rep .rdoc *{visibility:visible}body.pr-rep .rdoc{position:absolute;left:0;top:0;width:100%;border:0;box-shadow:none}body.pr-rep .rbtns{display:none}}
 .agc .st{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 .agc .st div{background:var(--soft);border-radius:8px;padding:8px 10px}
 .agc .st b{display:block;font-size:16px;font-variant-numeric:tabular-nums}
@@ -1015,6 +1084,7 @@ function applyFollowUp(po,res,who){
  if(d){if(n.dispatch)d.dispatch=n.dispatch;if(n.eta)d.eta=n.eta;d.log.unshift({ts:Date.now(),t:`AI follow-up call (simulated): ${res.turns.filter(t=>t.w==='v').map(t=>t.t).join(' ')}`});}
  if(n.delay){pushNotif('Critical',`Dispatch delayed: ${vend(po.vendorId).name} moved ${po.id} by ${n.delay} days`,{page:'orders',id:po.id},po.projectId);addAct('delay',`Dispatch delayed on ${po.id}: vendor waiting for stock`,{page:'orders',id:po.id},po.projectId);}
  else addAct('po',`Follow-up on ${po.id}: ${n.po||n.dispatch||'no change'} (simulated call)`,{page:'orders',id:po.id},po.projectId);
+ po.lastFu={ts:Date.now(),summary:n.delay?`Delay: ${n.delay} days, escalated`:n.po?`Now ${n.po}${n.eta?' · ETA '+n.eta:''}`:n.eta?`ETA ${n.eta}`:n.dispatch?`Dispatch: ${n.dispatch}`:'No change'};
  po.fu=(po.fu||0)+1;
 }
 
@@ -1044,11 +1114,12 @@ function commit(){Store.save();renderView();Drawer.paint();renderChrome();}
 function transcriptHTML(turns,vname){return turns.map(t=>`<div class="m ${t.w}">${t.w==='sys'?'':`<small>${t.w==='ai'?'Asha · AI agent':esc(vname||'Vendor')}</small>`}${esc(t.t)}</div>`).join('');}
 
 /* ============ Navigation & chrome ============ */
-const NAV=[['overview','Overview','home'],['agents','AI Agents','bot'],['requirements','Purchase Requirements','clip'],['rfqs','RFQ Management','send'],['vendors','Vendors','store'],['quotations','Quotations','file'],['orders','Purchase Orders','cart'],['deliveries','Deliveries','truck'],['projects','Projects','folder'],['intelligence','Procurement Intelligence','chart'],['conversations','Conversations','chat'],['integrations','Settings','gear']];
+const NAV=[['overview','Overview','home'],['projects','Projects','folder'],['requirements','Purchase Requirements','clip'],['rfqs','RFQ Management','send'],['vendors','Vendors','store'],['quotations','Quotations','file'],['orders','Purchase Orders','cart'],['deliveries','Deliveries','truck'],['agents','AI Agents','bot'],['conversations','Conversations','chat'],['intelligence','Procurement Intelligence','chart'],['reports','Reports','report'],['integrations','Settings','gear']];
 const pendingApprovals=()=>sc('rfqs').filter(f=>f.status!=='Closed'&&S.quotes.some(q=>q.rfqId===f.id&&q.status==='Received'));
 function renderChrome(){
  const cnt={requirements:sc('reqs').filter(r=>r.status==='Open').length,rfqs:sc('rfqs').filter(f=>f.status!=='Closed').length,quotations:pendingApprovals().length,orders:sc('pos').filter(p=>p.status==='Pending Approval').length,deliveries:sc('deliveries').filter(isLate).length};
- $('#nav').innerHTML=NAV.map(([k,l,i])=>`<a class="${ui.page===k?'on':''}" data-act="nav" data-id="${k}" href="#${k}" title="${l}">${ic(i)}<span>${l}</span>${cnt[k]?`<em class="ct ${k==='deliveries'||k==='quotations'||k==='orders'?'r':''}">${cnt[k]}</em>`:''}</a>`).join('');
+ cnt.agents=fuQueue().filter(r=>r.late).length;
+ $('#nav').innerHTML=NAV.map(([k,l,i])=>`<a class="${ui.page===k?'on':''}" data-act="nav" data-id="${k}" href="#${k}" title="${l}">${ic(i)}<span>${l}</span>${cnt[k]?`<em class="ct ${['deliveries','quotations','orders','agents'].includes(k)?'r':''}">${cnt[k]}</em>`:''}</a>`).join('');
  const un=S.notifs.filter(n=>!n.read&&inOrg(n)).length;
  $('#bellBtn').innerHTML=ic('bell')+(un?`<span class="dot">${un}</span>`:'');
  $('#orgSel').innerHTML=S.orgs.map(o=>opt(o.id,o.name,S.org)).join('');
@@ -1099,6 +1170,7 @@ function pOverview(){
   mkChart('cAct',{type:'line',data:{labels:days.map(fmtD),datasets:[{label:'RFQs',data:cnt(sc('rfqs'),x=>x.created),borderColor:COL.acc,backgroundColor:COL.acc+'22',cubicInterpolationMode:'monotone',fill:true,pointRadius:2},{label:'Quotes received',data:cnt(sc('quotes'),x=>x.created),borderColor:COL.blue,cubicInterpolationMode:'monotone',pointRadius:2},{label:'Orders placed',data:cnt(sc('pos'),x=>x.created),borderColor:COL.ink,borderDash:[4,3],cubicInterpolationMode:'monotone',pointRadius:2}]},options:chartOpts({y:{beginAtZero:true,ticks:{precision:0}}})});});
  return head(`Good ${greet}, ${esc(user().name.split(' ')[0])}`,`${esc(orgName())} · procurement across ${k.proj} active projects · ${fmtDL(TK())}`,`<button data-act="nav" data-id="conversations">${ic('chat')}Open chat simulator</button><button class="acc" data-act="newReq">${ic('plus')}New requirement</button>`)+
  `<div class="grid kpis">${K.map(x=>`<div class="card kpi ${x[5]?'hot':''}" data-act="nav" data-id="${x[3]}" role="button" tabindex="0"><div class="l">${ic(x[2])}${x[0]}</div><div class="v">${x[1]}</div><div class="s">${x[4]}</div></div>`).join('')}</div>
+ <div class="card mt"><div class="ch"><h3>Procurement workflow</h3><a class="lk sm" data-act="nav" data-id="reports">Open workflow report</a></div><div class="cb">${pipelineHTML(wfStages())}</div></div>
  <div class="grid g2 mt"><div class="card"><div class="ch"><h3>Procurement activity, last 14 days</h3><span class="mut sm">RFQs, quotes and orders per day</span></div><div class="cb"><div class="chartbox"><canvas id="cAct" aria-label="Daily RFQs, quotes and orders"></canvas></div></div></div>
  <div class="card"><div class="ch"><h3>Procurement status</h3></div><div class="cb bars">${pipe.map(p=>`<div data-act="nav" data-id="${p[2]}" style="cursor:pointer"><div class="bl"><span>${p[0]}</span><b class="num">${p[1]}</b></div><div class="bar"><i style="width:${p[1]/pmax*100}%"></i></div></div>`).join('')}</div></div></div>
  <div class="grid g3 mt"><div class="card"><div class="ch"><h3>Risk alerts</h3>${bd(risks.length+' open')}</div><div class="list">${risks.slice(0,6).map(r=>`<div><div class="ico ${r.pr==='Critical'||r.pr==='High'?'r':'a'}">${ic(r.ic)}</div><div class="grow"><div class="sm">${esc(r.t)}</div><div class="xs mut">${esc(r.k)}</div></div><button class="sm ghost" data-act="goRef" data-id="${r.ref.page}|${r.ref.id}">Open</button></div>`).join('')||empty('No open risks')}</div></div>
@@ -1124,9 +1196,13 @@ const AGDESC={rfq:['Interprets requirements, picks vendors, generates RFQs and c
 function agentPending(k){if(k==='rfq')return sc('reqs').filter(r=>r.status==='Open').length;if(k==='quote')return pendingApprovals().filter(f=>!f.analysed).length;if(k==='follow')return sc('pos').filter(p=>['Sent','Vendor Confirmed'].includes(p.status)).length;return sc('deliveries').filter(d=>!isDone(d)&&!d.siteReceived).length;}
 function pAgents(){
  const lf=F('agent');const logs=S.agentLogs.filter(l=>!lf||l.agent===lf).slice(0,40);
- return head('AI Agents','Four agents handle coordination. People make every purchase decision.',`<span class="sim">All agent runs are simulated</span>`)+
- `<div class="grid g4">${Object.entries(S.agents).map(([k,a])=>{const run=ui.agentRun[k];return`<div class="card agc"><div class="top2"><div class="row"><div class="agic">${ic(AGDESC[k][1])}</div><div><h3>${esc(a.name)}</h3><div class="xs mut">Last run ${ago(a.last)}</div></div></div>${bd(run?'Running':a.status)}</div><p class="sm mut" style="margin:0">${AGDESC[k][0]}</p><div class="st"><div><b>${a.done}</b><span>Completed</span></div><div><b>${agentPending(k)}</b><span>Pending</span></div><div><b>${a.success}%</b><span>Success</span></div><div><b>${esc(a.avg)}</b><span>Avg time</span></div></div><div class="sm"><span class="mut">Current task: </span>${esc(run?run.text:a.current)}</div>${run?`<div class="prog"><i style="width:${run.step/run.total*100}%"></i></div>`:''}<div class="row"><button class="acc sm" data-act="agentRun" data-id="${k}" ${run||a.status==='Paused'?'disabled':''}>${ic('play')}Run agent</button><button class="sm" data-act="agentPause" data-id="${k}" ${run?'disabled':''}>${a.status==='Paused'?ic('play')+'Resume':ic('pause')+'Pause'}</button><button class="sm" data-act="agentLogs" data-id="${k}">${ic('eye')}Logs</button><button class="sm" data-act="agentCfg" data-id="${k}">${ic('gear')}Configure</button></div></div>`;}).join('')}</div>
- <div class="card mt"><div class="ch"><h3>Activity timeline and execution logs</h3><select data-f="agent" id="fAgent" style="width:auto">${opt('','All agents',lf)}${Object.entries(S.agents).map(([k,a])=>opt(k,a.name,lf)).join('')}</select></div><div class="logs">${logs.map(logRow).join('')||empty('No logs yet')}</div></div>`;
+ const Q=fuQueue(),due=Q.filter(r=>r.late||r.due==='Now'||r.due<=TK());
+ return head('AI Agents','Four agents handle the calling and chasing. People make every purchase decision.',`<span class="sim">All agent runs and calls are simulated</span>`)+
+ `<div class="card"><div class="ch"><h3>Procurement workflow right now</h3><span class="mut sm">Who owns each stage. Select a stage to open it.</span></div><div class="cb">${pipelineHTML(wfStages())}</div></div>
+ <div class="grid g4 mt">${Object.entries(S.agents).map(([k,a])=>{const run=ui.agentRun[k];return`<div class="card agc"><div class="agh"><div class="agic">${ic(AGDESC[k][1])}</div><div><h3>${esc(a.name)}</h3><div class="agm">${bd(run?'Running':a.status)}<span class="xs mut">Last run ${ago(a.last)}</span></div></div></div><p class="agd">${AGDESC[k][0]}</p><div class="st"><div><b>${a.done}</b><span>Completed</span></div><div><b>${agentPending(k)}</b><span>Pending</span></div><div><b>${a.success}%</b><span>Success</span></div><div><b>${esc(a.avg)}</b><span>Avg time</span></div></div><div class="agt"><span class="mut">Current task</span>${esc(run?run.text:a.current)}</div>${run?`<div class="prog"><i style="width:${run.step/run.total*100}%"></i></div>`:''}<div class="acts"><button class="acc sm" data-act="agentRun" data-id="${k}" ${run||a.status==='Paused'?'disabled':''}>${ic('play')}Run agent</button><button class="sm" data-act="agentPause" data-id="${k}" ${run?'disabled':''}>${a.status==='Paused'?ic('play')+'Resume':ic('pause')+'Pause'}</button><button class="sm" data-act="agentLogs" data-id="${k}">${ic('eye')}Logs</button><button class="sm" data-act="agentCfg" data-id="${k}">${ic('gear')}Configure</button></div></div>`;}).join('')}</div>
+ <div class="card mt"><div class="ch"><div><h3>Vendor follow-up queue</h3><div class="xs mut">${Q.length} open item${Q.length===1?'':'s'} · ${due.length} due now. Each follow-up call updates the PO, delivery or RFQ status automatically.</div></div><div class="row"><button class="sm acc" data-act="fuAll" ${due.length&&!ui.busy.fuAll?'':'disabled'}>${ic('phone')}${ui.busy.fuAll?'Following up…':`Follow up on ${due.length} due`}</button></div></div>
+ ${tbl([{h:'Action',k:r=>`<span class="b ${r.late?'bad':r.act==='Chase quote'?'acc':'info'}">${r.act}</span>`},{h:'Reference',k:r=>`<a class="lk" data-act="goRef" data-id="${r.pg}|${esc(r.ref)}">${esc(r.ref)}</a><div class="xs mut">${esc(r.what)}</div>`},{h:'Vendor',k:r=>`<span class="sm b6">${esc(vend(r.vendor).name)}</span><div class="xs mut">${esc(vend(r.vendor).phone)}</div>`},{h:'Current status',k:r=>`${bd(r.status)}${r.sub?`<div class="xs mut">${esc(r.sub)}</div>`:''}`},{h:'Due',k:r=>`${r.due==='Now'?'Now':fmtD(r.due)}${r.late?' <span class="b bad">Late</span>':''}`},{h:'Last follow-up',k:r=>r.last?`<span class="sm">${ago(r.last.ts)}</span><div class="xs mut">${esc(r.last.summary)}</div>`:'<span class="mut sm">Not yet</span>'},{h:'',k:r=>`<button class="sm" data-act="fuNow" data-id="${esc(r.id)}">${ic('phone')}Follow up now</button>`}],Q).replace('<table>','<table class="fuq">')||empty('No vendor follow-ups pending. Every open order is confirmed or delivered.')}</div>
+ <div class="card mt"><div class="ch"><h3>Activity timeline and execution logs</h3><select data-f="agent" id="fAgent" style="width:auto" aria-label="Filter by agent">${opt('','All agents',lf)}${Object.entries(S.agents).map(([k,a])=>opt(k,a.name,lf)).join('')}</select></div><div class="logs">${logs.map(logRow).join('')||empty('No logs yet')}</div></div>`;
 }
 const logRow=l=>`<div><span class="mut">${fmtT(l.ts)}</span><span><span class="lv ${l.level}">${l.level.toUpperCase()}</span> · ${esc(S.agents[l.agent].name)}</span><span>${esc(l.text)}</span></div>`;
 function runAgent(k){
@@ -1650,7 +1726,142 @@ function pIntegrations(){
  ${tbl([{h:'Provider',k:x=>`<div class="b6">${esc(x[1])}</div><div class="xs mut">${esc(x[3])}</div>`},{h:'Category',k:x=>esc(x[2])},{h:'Integration status',k:()=>bd('Not connected')},{h:'Configuration',k:()=>'<span class="sm mut">Server-side, not configured</span>'},{h:'Last test',k:x=>S.integ[x[0]]?`${bd('Simulated test passed')}<div class="xs mut">${ago(S.integ[x[0]])}</div>`:'<span class="mut sm">—</span>'},{h:'',k:x=>`<div class="row" style="flex-wrap:nowrap"><button class="sm" data-act="integTest" data-id="${x[0]}">${ic('plug')}Test connection</button><a class="lk sm" href="${x[4]}" target="_blank" rel="noopener">Docs</a></div>`}],INTEG)}</div>
  <div class="card mt"><div class="ch"><h3>Demo data</h3></div><div class="cb row"><button class="dng" data-act="resetDemo">${ic('refresh')}Reset demo data</button><button data-act="exportJson">${ic('copy')}Copy data as JSON</button><span class="mut sm">Data is stored in this browser only (localStorage).</span></div></div>`;
 }
-const PAGES={overview:pOverview,agents:pAgents,requirements:pRequirements,rfqs:pRfqs,vendors:pVendors,quotations:pQuotations,orders:pOrders,deliveries:pDeliveries,projects:pProjects,intelligence:pIntelligence,conversations:pConversations,integrations:pIntegrations};
+/* REPORTS_FEAT */
+/* ---- Procurement workflow pipeline (shared by Overview, AI Agents, Reports) ---- */
+function wfStages(pid){
+ const inP=x=>!pid||x.projectId===pid;
+ const R=sc('reqs').filter(inP),F=sc('rfqs').filter(inP),O=sc('pos').filter(inP),D=sc('deliveries').filter(inP);
+ const pa=pendingApprovals().filter(inP);
+ return [
+  {l:'Requirements open',n:R.filter(r=>r.status==='Open').length,o:'RFQ Agent',pg:'requirements',ic:'clip',w:R.filter(r=>r.status==='Open'&&r.due<=addDays(3)).length,wl:'due within 3 days'},
+  {l:'Collecting quotes',n:F.filter(f=>['Draft','Ready','Calling vendors','Awaiting quotations','Partially completed'].includes(f.status)&&!pa.includes(f)).length,o:'RFQ Agent',pg:'rfqs',ic:'phone',w:F.filter(f=>f.status!=='Closed'&&Object.values(f.calls).some(c=>FAILS.includes(c.status))).length,wl:'with unanswered vendors'},
+  {l:'Awaiting your decision',n:pa.length+O.filter(o=>o.status==='Pending Approval').length,o:'You',pg:'quotations',ic:'check',w:S.quotes.filter(q=>inP(q)&&q.status==='Received'&&q.validity&&diffDays(q.validity,TK())<=1).length,wl:'quotes expiring'},
+  {l:'Awaiting vendor confirmation',n:O.filter(o=>['Approved','Sent'].includes(o.status)).length,o:'Order Follow-up',pg:'orders',ic:'cart',w:O.filter(o=>o.status==='Approved').length,wl:'approved, not yet sent'},
+  {l:'Awaiting dispatch',n:O.filter(o=>o.status==='Vendor Confirmed').length,o:'Order Follow-up',pg:'orders',ic:'clock',w:O.filter(o=>o.status==='Vendor Confirmed'&&o.expected<=addDays(1)).length,wl:'due within a day'},
+  {l:'In transit',n:D.filter(d=>!d.siteReceived&&!d.verified&&['Dispatched','In transit','Vendor reports delivered'].includes(d.dispatch)).length,o:'Delivery Agent',pg:'deliveries',ic:'truck',w:D.filter(isLate).length,wl:'past expected date'},
+  {l:'Received at site',n:D.filter(d=>d.siteReceived||d.verified).length,o:'Site team',pg:'deliveries',ic:'box',w:D.filter(d=>d.discrepancy||(d.siteReceived&&d.recv<(byId('pos',d.poId)||{qty:0}).qty)).length,wl:'with shortfalls'}];
+}
+function pipelineHTML(st){return `<div class="pipew"><div class="pipe">${st.map(s=>`<a class="pst" data-act="nav" data-id="${s.pg}" href="#${s.pg}"><div class="pst-t">${ic(s.ic)}<span>${s.l}</span></div><b>${s.n}</b><div>${s.o==='You'?'<span class="b warn">You decide</span>':`<span class="b">${esc(s.o)}</span>`}</div>${s.w?`<div class="pst-w">${ic('alert')}<span>${s.w} ${s.wl}</span></div>`:'<div class="pst-w ok">'+ic('check')+'<span>On track</span></div>'}</a>`).join('')}</div></div>`;}
+
+/* ---- Vendor follow-up queue ---- */
+function fuQueue(){
+ const rows=[];
+ sc('pos').filter(p=>['Sent','Vendor Confirmed','Dispatched'].includes(p.status)).forEach(p=>{
+  const d=S.deliveries.find(x=>x.poId===p.id);if(d&&(d.siteReceived||d.verified))return;
+  const late=p.expected<TK();
+  const act=p.status==='Sent'?'Confirm order':p.status==='Vendor Confirmed'?'Check dispatch':'Get ETA';
+  const due=p.status==='Sent'?'Now':p.status==='Vendor Confirmed'?addDays(-1,p.expected):p.expected;
+  rows.push({id:'po|'+p.id,act,ref:p.id,pg:'orders',vendor:p.vendorId,what:`${p.material.split(',')[0]} · ${p.qty} ${p.unit}`,status:p.status,sub:d?'Dispatch: '+d.dispatch:'',due,late,last:p.lastFu||null,pr:late?0:p.status==='Sent'?1:2});});
+ sc('rfqs').filter(f=>!['Closed','Draft'].includes(f.status)).forEach(f=>f.vendorIds.forEach(v=>{
+  const c=f.calls[v];if(!c||!FAILS.includes(c.status))return;const call=byId('calls',c.callId);
+  rows.push({id:`rfq|${f.id}|${v}`,act:'Chase quote',ref:f.id,pg:'rfqs',vendor:v,what:`${mat(f.matId).name.split(',')[0]} · ${f.qty} ${f.unit}`,status:c.status,sub:`Attempt ${(f.attempts||{})[v]||1}`,due:f.deadline,late:f.deadline<TK(),last:call?{ts:call.ts,summary:c.status}:null,pr:1});}));
+ return rows.sort((a,b)=>a.pr-b.pr||String(a.due).localeCompare(String(b.due)));
+}
+
+/* ---- Reports ---- */
+const REPORTS=[['exec','Executive summary','spark','Spend, savings, speed and risk at a glance','Summary'],['actions','Recommended actions','target','What to do this week, ranked by impact','Actions'],['workflow','Workflow and bottlenecks','layers','Where requests wait, and for how long','Workflow'],['vendors','Vendor scorecard','store','Who quotes, who delivers, who to replace','Vendors'],['savings','Savings and prices','inr','What comparing quotes saved, and price trends','Savings'],['delivery','Deliveries and delays','truck','On-time performance and shortfalls','Deliveries'],['projects','Project procurement status','folder','Budget, open needs and risk per project','Projects']];
+function repData(days,pid){
+ const from=addDays(-days),inP=x=>!pid||x.projectId===pid;
+ const P=sc('pos').filter(p=>inP(p)&&p.created>=from),ordered=P.filter(p=>FLOW.indexOf(p.status)>=2);
+ const F=sc('rfqs').filter(f=>inP(f)&&f.created>=from),decided=F.filter(f=>f.decision);
+ const sav=decided.map(f=>{const qs=S.quotes.filter(q=>q.rfqId===f.id),w=byId('quotes',f.decision.quoteId);const L=qs.map(landed);return{f,w,qs,hi:Math.max(...L),lo:Math.min(...L),saved:w?Math.max(...L)-landed(w):0,followed:!f.decision.override};});
+ const D=sc('deliveries').filter(d=>inP(d)&&((byId('pos',d.poId)||{}).created||'')>=from);
+ const done=D.filter(d=>d.siteReceived||d.verified),onTime=done.filter(d=>!d.receivedOn||d.receivedOn<=d.expected),late=D.filter(isLate);
+ const C=sc('calls').filter(c=>inP(c)&&dkey(new Date(c.ts))>=from),resp=C.length?C.filter(c=>!FAILS.includes(c.outcome)).length/C.length:0;
+ const col=F.filter(f=>f.collectH),cyc=ordered.map(p=>{const r=byId('reqs',p.reqId);return r?Math.max(0,(p.createdTs-r.createdTs)/864e5):0;});
+ return{from,P,ordered,F,decided,sav,D,done,onTime,late,C,resp,spend:sum(ordered.map(poTotal)),saved:sum(sav.map(x=>x.saved)),avgCollect:col.length?sum(col.map(f=>f.collectH))/col.length:0,cycle:cyc.length?sum(cyc)/cyc.length:0,onTimePct:done.length?onTime.length/done.length*100:null};
+}
+function recActions(pid){
+ const inP=x=>!pid||x.projectId===pid,L=[];
+ pendingApprovals().filter(inP).forEach(f=>{const qs=S.quotes.filter(q=>q.rfqId===f.id),req=byId('reqs',f.reqId);if(!req)return;const rec=AIService.recommendVendor(qs,req);if(!rec)return;const w=byId('quotes',rec.quoteId);const exp=qs.some(q=>q.status==='Received'&&q.validity&&diffDays(q.validity,TK())<=1);
+  L.push({pr:exp?'Critical':'High',t:`Decide on ${mat(f.matId).name.split(',')[0]} (${f.id})`,why:`AI recommends ${vend(rec.vendorId).name} at ₹${w.price}/${w.unit} with ${w.days}-day delivery.${exp?' A quote expires within a day.':''}`,imp:Math.max(...qs.map(landed))-landed(w),il:'saved vs highest quote',ref:['quotations',f.id],cta:'Review quotes'});});
+ sc('pos').filter(p=>inP(p)&&p.status==='Pending Approval').forEach(p=>L.push({pr:'High',t:`Approve ${p.id}`,why:`${vend(p.vendorId).name} · ${p.material.split(',')[0]} · expected ${fmtD(p.expected)}. Nothing ships until it is approved and sent.`,imp:poTotal(p),il:'order value',ref:['orders',p.id],cta:'Open PO'}));
+ sc('pos').filter(p=>inP(p)&&p.status==='Approved').forEach(p=>L.push({pr:'High',t:`Send ${p.id} to the vendor`,why:`Approved but not yet sent to ${vend(p.vendorId).name}. Follow-ups start once it is sent.`,imp:poTotal(p),il:'order value',ref:['orders',p.id],cta:'Open PO'}));
+ sc('deliveries').filter(d=>inP(d)&&isLate(d)).forEach(d=>{const p=byId('pos',d.poId);L.push({pr:'Critical',t:`Chase late delivery ${p.id}`,why:`${vend(p.vendorId).name} is ${lateDays(d)} day(s) past the expected date for ${p.material.split(',')[0]}. Run a follow-up call or line up another vendor.`,imp:lateDays(d)*25000,il:'est. delay cost at ₹25,000/day',ref:['deliveries',d.id],cta:'Open delivery'});});
+ sc('deliveries').filter(d=>inP(d)&&(d.discrepancy||(d.siteReceived&&d.recv<byId('pos',d.poId).qty))).forEach(d=>{const p=byId('pos',d.poId),short=Math.max(0,p.qty-d.recv);L.push({pr:'High',t:`Resolve shortfall on ${p.id}`,why:d.discrepancy?`${d.discrepancy.type} reported at site.`:`${short} ${p.unit} short. Raise it with ${vend(p.vendorId).name} before the invoice is paid.`,imp:short*p.price*(1+p.gst/100),il:'value of short quantity',ref:['deliveries',d.id],cta:'Open delivery'});});
+ sc('reqs').filter(r=>inP(r)&&r.status==='Open'&&r.due<=addDays(4)).forEach(r=>L.push({pr:'High',t:`Start an RFQ for ${r.material.split(',')[0]}`,why:`${r.id} is needed by ${fmtD(r.due)} and no vendor has been called yet.`,imp:0,ref:['requirements',r.id],cta:'Open requirement'}));
+ const byM={};sc('reqs').filter(r=>inP(r)&&['Open','In RFQ'].includes(r.status)).forEach(r=>{(byM[r.cat]=byM[r.cat]||[]).push(r);});
+ Object.entries(byM).filter(([c,a])=>a.length>1&&new Set(a.map(r=>r.projectId)).size>1).forEach(([c,a])=>{const v=sum(a.map(r=>r.qty*mat(r.matId).base));L.push({pr:'Medium',t:`Bundle ${c.toLowerCase()} purchases across projects`,why:`${a.length} open requirements across ${new Set(a.map(r=>r.projectId)).size} projects. One combined RFQ to shared vendors usually earns a 2–5% volume discount.`,imp:v*0.03,il:'est. at 3% discount',ref:['requirements',a[0].id],cta:'View requirements'});});
+ S.vendors.forEach(v=>{const s=vendorScore(v);if(s.calls>=2&&s.resp<60)L.push({pr:'Medium',t:`Review ${v.name}`,why:`Answered ${s.resp}% of ${s.calls} calls. Swap in a better-scoring vendor for ${v.cats.join(', ')} RFQs.`,imp:0,ref:['vendors',v.id],cta:'Open vendor'});});
+ S.vendors.filter(v=>!v.preferred).map(v=>[v,vendorScore(v)]).filter(([v,s])=>s.total>=86&&s.quotes>=2).sort((a,b)=>b[1].total-a[1].total).slice(0,2).forEach(([v,s])=>L.push({pr:'Low',t:`Mark ${v.name} as preferred`,why:`Score ${s.total} with ${s.onTime}% on-time delivery. Preferred vendors are called first on new RFQs.`,imp:0,ref:['vendors',v.id],cta:'Open vendor'}));
+ const o={Critical:0,High:1,Medium:2,Low:3};return L.sort((a,b)=>o[a.pr]-o[b.pr]||b.imp-a.imp);
+}
+const actRowR=a=>`<div class="ract">${bd(a.pr)}<div class="grow"><b>${esc(a.t)}</b><div class="sm mut">${esc(a.why)}</div><button class="sm" data-act="goRef" data-id="${a.ref[0]}|${esc(a.ref[1])}">${esc(a.cta)}</button></div>${a.imp?`<div class="rimp"><b>${inrc(a.imp)}</b><small>${esc(a.il)}</small></div>`:''}</div>`;
+const rkpis=list=>`<div class="rk">${list.map(([l,v,s,hot])=>`<div class="${hot?'hot':''}"><small>${l}</small><b>${v}</b>${s?`<span>${s}</span>`:''}</div>`).join('')}</div>`;
+const dur=h=>h==null||!isFinite(h)?'—':h<48?h.toFixed(1)+' h':(h/24).toFixed(1)+' days';
+function stageTimes(d){
+ const avg=a=>{a=a.filter(x=>x!=null&&isFinite(x)&&x>=0);return a.length?sum(a)/a.length:null;};
+ const tl=(p,s)=>(p.timeline.find(t=>t.s===s)||{}).ts;
+ const tr=(a,b)=>avg(d.P.map(p=>{const x=tl(p,a),y=tl(p,b);return x&&y?(y-x)/36e5:null;}));
+ return[['Requirement raised → RFQ sent',avg(d.F.map(f=>{const r=byId('reqs',f.reqId);return r?(f.createdTs-r.createdTs)/36e5:null;}))],['RFQ sent → quotes collected',avg(d.F.map(f=>f.collectH||null))],['Quotes in → decision made',avg(d.decided.map(f=>{const qs=S.quotes.filter(q=>q.rfqId===f.id);return qs.length?(f.decision.ts-Math.max(...qs.map(q=>q.createdTs)))/36e5:null;}))],['Decision → PO drafted',avg(d.P.map(p=>{const f=byId('rfqs',p.rfqId);return f&&f.decision?(p.createdTs-f.decision.ts)/36e5:null;}))],['PO approved → sent to vendor',tr('Approved','Sent')],['PO sent → vendor confirmed',tr('Sent','Vendor Confirmed')],['Confirmed → dispatched',tr('Vendor Confirmed','Dispatched')],['Dispatched → delivered',tr('Dispatched','Delivered')]];
+}
+const REPBODY={
+ exec(d,days,pid){
+  const acts=recActions(pid).slice(0,5),st=wfStages(pid);
+  const fol=d.sav.filter(x=>x.followed).length;
+  const byP=pid?Object.entries(d.ordered.reduce((m,p)=>{const c=mat(p.matId).cat;m[c]=(m[c]||0)+poTotal(p);return m;},{})):orgProjects().map(p=>[p.name,sum(d.ordered.filter(x=>x.projectId===p.id).map(poTotal))]);
+  ui.after.push(()=>mkChart('repC1',{type:'bar',data:{labels:byP.map(x=>x[0].split(' ').slice(0,2).join(' ')),datasets:[{label:'Ordered spend',data:byP.map(x=>Math.round(x[1])),backgroundColor:COL.acc,borderRadius:6}]},options:chartOpts({y:{ticks:{callback:v=>inrc(v)}}},{plugins:{legend:{display:false}}})}));
+  return `${rkpis([['Ordered spend',inrc(d.spend),`${d.ordered.length} purchase orders`],['Saved vs highest quote',inrc(d.saved),d.spend?`${(d.saved/(d.spend+d.saved)*100).toFixed(1)}% of spend`:'',1],['Avg quote collection',dur(d.avgCollect),'RFQ to quotes in'],['Requirement to PO',d.cycle?d.cycle.toFixed(1)+' days':'—','Average cycle'],['On-time delivery',d.onTimePct==null?'—':Math.round(d.onTimePct)+'%',`${d.done.length} received`],['Vendor response',Math.round(d.resp*100)+'%',`${d.C.length} AI calls`]])}
+  <div class="rx"><div><section class="rsec"><h3>What happened</h3><div class="rnarr"><p>${d.F.length} RFQs were raised and ${d.decided.length} were decided. The AI agents placed ${d.C.length} vendor calls, and ${Math.round(d.resp*100)}% ended with a quote or a clarification.</p><p>Comparing quotes saved ${inr(d.saved)} against the highest quote on each decision.${d.sav.length?` The AI recommendation was followed in ${fol} of ${d.sav.length} decisions.`:''}</p><p>${d.late.length?`${d.late.length} deliver${d.late.length>1?'ies are':'y is'} past the expected date and need attention.`:'No deliveries are past their expected date.'} ${st[2].n?`${st[2].n} item${st[2].n>1?'s are':' is'} waiting for your decision.`:''}</p></div></section>
+  <section class="rsec"><h3>${pid?'Ordered spend by category':'Ordered spend by project'}</h3><div class="chartbox s"><canvas id="repC1"></canvas></div></section></div>
+  <div><section class="rsec"><h3>Top actions this week <a class="lk sm" data-act="repPick" data-id="actions" style="float:right;font-weight:500">All ${recActions(pid).length} actions</a></h3>${acts.map(a=>actRowR(a).replace('class="ract"','class="ract c"')).join('')||empty('Nothing needs attention')}</section></div></div>
+  <section class="rsec"><h3>Procurement workflow right now</h3>${pipelineHTML(st)}</section>`;
+ },
+ actions(d,days,pid){const L=recActions(pid);const tot=sum(L.map(a=>a.imp||0));
+  return `${rkpis([['Actions',L.length],['Critical',L.filter(a=>a.pr==='Critical').length,'',1],['High',L.filter(a=>a.pr==='High').length],['Value at stake',inrc(tot),'Savings, delay cost and open orders']])}<section class="rsec"><h3>Ranked by urgency, then by value</h3>${L.map(actRowR).join('')||empty('Nothing needs attention')}</section><p class="note">${ic('info')}<span>Estimates use workspace data. Delay cost uses ₹25,000 per site per day; change it in Settings for your firm.</span></p>`;},
+ workflow(d,days,pid){
+  const t=stageTimes(d),mx=Math.max(1,...t.map(x=>x[1]||0)),worst=t.reduce((a,b)=>(b[1]||0)>(a[1]||0)?b:a,t[0]);
+  const inP=x=>!pid||x.projectId===pid;
+  const stuck=[];
+  sc('rfqs').filter(f=>inP(f)&&!['Closed','Draft'].includes(f.status)&&Date.now()-f.createdTs>2*864e5).forEach(f=>stuck.push([`${f.id} · ${mat(f.matId).name.split(',')[0]}`,`Collecting quotes for ${Math.floor((Date.now()-f.createdTs)/864e5)} days`,'rfqs',f.id]));
+  pendingApprovals().filter(inP).forEach(f=>{const qs=S.quotes.filter(q=>q.rfqId===f.id);const h=(Date.now()-Math.max(...qs.map(q=>q.createdTs)))/36e5;if(h>24)stuck.push([`${f.id} · ${mat(f.matId).name.split(',')[0]}`,`Quotes waiting for a decision for ${dur(h)}`,'quotations',f.id]);});
+  sc('pos').filter(p=>inP(p)&&p.status==='Sent').forEach(p=>{const ts=(p.timeline.find(x=>x.s==='Sent')||{}).ts;if(ts&&Date.now()-ts>864e5)stuck.push([`${p.id} · ${vend(p.vendorId).name}`,'Sent but not confirmed by the vendor for over a day','orders',p.id]);});
+  sc('deliveries').filter(d2=>inP(d2)&&isLate(d2)).forEach(d2=>stuck.push([`${d2.poId} · ${vend(byId('pos',d2.poId).vendorId).name}`,`${lateDays(d2)} day(s) past expected delivery`,'deliveries',d2.id]));
+  const weeks=[...Array(8)].map((_,i)=>addDays(-7*(7-i)-6));
+  ui.after.push(()=>mkChart('repC2',{type:'bar',data:{labels:weeks.map(w=>fmtD(w)),datasets:[{label:'RFQs raised',data:weeks.map(w=>sc('rfqs').filter(f=>inP(f)&&f.created>=w&&f.created<=addDays(6,w)).length),backgroundColor:COL.acc,borderRadius:4},{label:'POs created',data:weeks.map(w=>sc('pos').filter(p=>inP(p)&&p.created>=w&&p.created<=addDays(6,w)).length),backgroundColor:COL.ink,borderRadius:4}]},options:chartOpts({y:{beginAtZero:true,ticks:{precision:0}}})}));
+  return `<section class="rsec"><h3>Where everything is right now</h3>${pipelineHTML(wfStages(pid))}</section>
+  <section class="rsec"><h3>Average time in each step</h3><p class="sm mut" style="margin:0 0 8px">${worst&&worst[1]?`The slowest step is <b>${esc(worst[0])}</b> at ${dur(worst[1])}.`:'Not enough completed steps in this period yet.'}</p>${t.map(([l,h])=>`<div class="sbar ${h&&worst&&l===worst[0]?'hot':''}"><span>${l}</span><div class="bar"><i style="width:${h?Math.max(3,h/mx*100):0}%"></i></div><b class="num">${dur(h)}</b></div>`).join('')}</section>
+  <div class="grid g2e"><section class="rsec"><h3>Stuck items</h3>${stuck.map(s=>`<div class="ract"><span class="b warn">Waiting</span><div class="grow"><b>${esc(s[0])}</b><div class="sm mut">${esc(s[1])}</div></div><button class="sm" data-act="goRef" data-id="${s[2]}|${esc(s[3])}">Open</button></div>`).join('')||empty('Nothing is stuck')}</section><section class="rsec"><h3>Throughput, last 8 weeks</h3><div class="chartbox s"><canvas id="repC2"></canvas></div></section></div>`;
+ },
+ vendors(d,days,pid){
+  const V=S.vendors.map(v=>{const s=vendorScore(v),qs=S.quotes.filter(q=>q.vendorId===v.id),won=qs.filter(q=>q.status==='Approved').length,pi=qs.length?sum(qs.map(q=>q.price/mat(q.matId).base))/qs.length*100:null;return{v,s,qs:qs.length,won,pi};}).sort((a,b)=>b.s.total-a.s.total);
+  const risk=V.filter(x=>x.s.total<78||(x.s.calls>=2&&x.s.resp<60));
+  return `${rkpis([['Vendors',V.length],['Average score',Math.round(sum(V.map(x=>x.s.total))/V.length)],['Preferred',V.filter(x=>x.v.preferred).length],['Needs review',risk.length,'Low score or response',risk.length>0]])}
+  <section class="rsec"><h3>Scorecard</h3>${tbl([{h:'Vendor',k:x=>`<a class="lk" data-act="openVendor" data-id="${x.v.id}">${esc(x.v.name)}</a>${x.v.preferred?' <span class="b acc">Preferred</span>':''}<div class="xs mut">${x.v.cats.map(esc).join(', ')}</div>`},{h:'Quotes',n:1,k:x=>x.qs},{h:'Win rate',n:1,k:x=>x.qs?Math.round(x.won/x.qs*100)+'%':'—'},{h:'Price vs list',n:1,k:x=>x.pi==null?'—':`<span style="color:${x.pi<=100?'var(--ok)':'var(--bad)'}">${x.pi.toFixed(1)}</span>`},{h:'Response',n:1,k:x=>x.s.resp+'%'},{h:'On-time',n:1,k:x=>x.s.onTime+'%'},{h:'Score',n:1,k:x=>`<span class="score ${scoreCls(x.s.total)}">${x.s.total}</span>`},{h:'Flag',k:x=>risk.includes(x)?'<span class="b warn">Review</span>':x.s.total>=88?'<span class="b ok">Strong</span>':''}],V)}</section>
+  <section class="rsec"><h3>Recommendations</h3>${recActions(pid).filter(a=>a.ref[0]==='vendors').map(actRowR).join('')||empty('No vendor changes recommended')}</section><p class="note">${ic('info')}<span>Price vs list compares quoted rates with list prices (100 = list). Scores are simulated from demo data.</span></p>`;
+ },
+ savings(d){
+  const fol=d.sav.filter(x=>x.followed).length;const cats={};S.quotes.filter(inOrg).forEach(q=>{const m=mat(q.matId);(cats[m.cat]=cats[m.cat]||[]).push(q.price/m.base*100);});
+  const ce=Object.entries(cats);
+  ui.after.push(()=>mkChart('repC3',{type:'bar',data:{labels:ce.map(x=>x[0]),datasets:[{label:'Avg quoted price vs list (100 = list)',data:ce.map(x=>+(sum(x[1])/x[1].length).toFixed(1)),backgroundColor:ce.map(x=>sum(x[1])/x[1].length<=100?COL.green:COL.acc),borderRadius:6}]},options:chartOpts({y:{min:80,max:115}},{plugins:{legend:{display:false}}})}));
+  return `${rkpis([['Decisions',d.sav.length],['Total saved',inrc(d.saved),'vs highest quote',1],['Average saving',d.sav.length?(sum(d.sav.map(x=>x.hi?x.saved/x.hi*100:0))/d.sav.length).toFixed(1)+'%':'—'],['AI pick followed',d.sav.length?Math.round(fol/d.sav.length*100)+'%':'—',`${fol} of ${d.sav.length}`]])}
+  <section class="rsec"><h3>Savings by decision</h3>${tbl([{h:'RFQ',k:x=>`<a class="lk" data-act="goRef" data-id="quotations|${x.f.id}">${x.f.id}</a>`},{h:'Material',k:x=>esc(mat(x.f.matId).name.split(',')[0])},{h:'Quotes',n:1,k:x=>x.qs.length},{h:'Lowest',n:1,k:x=>inr(x.lo)},{h:'Highest',n:1,k:x=>inr(x.hi)},{h:'Approved',k:x=>x.w?esc(vend(x.w.vendorId).name):'—'},{h:'Saved',n:1,k:x=>`<b>${inr(x.saved)}</b>`},{h:'AI pick',k:x=>x.followed?'<span class="b ok">Followed</span>':'<span class="b warn">Overridden</span>'}],d.sav)||empty('No decisions in this period')}</section>
+  <section class="rsec"><h3>Quoted price vs list, by category</h3><div class="chartbox s"><canvas id="repC3"></canvas></div><p class="sm mut" style="margin:6px 0 0">Below 100 means vendors are quoting under list price in that category.</p></section>`;
+ },
+ delivery(d,days,pid){
+  const open=d.D.filter(x=>!x.siteReceived&&!x.verified);const short=d.D.filter(x=>x.discrepancy||(x.siteReceived&&x.recv<byId('pos',x.poId).qty));
+  const byV={};d.D.forEach(x=>{const v=byId('pos',x.poId).vendorId;byV[v]=byV[v]||{n:0,late:0};byV[v].n++;if(isLate(x))byV[v].late++;});
+  return `${rkpis([['Deliveries',d.D.length],['Received',d.done.length],['On-time',d.onTimePct==null?'—':Math.round(d.onTimePct)+'%'],['Late right now',d.late.length,'',d.late.length>0],['Shortfalls',short.length,'',short.length>0]])}
+  <section class="rsec"><h3>Open deliveries</h3>${tbl([{h:'PO',k:x=>`<a class="lk" data-act="goRef" data-id="deliveries|${x.id}">${x.poId}</a>`},{h:'Vendor',k:x=>esc(vend(byId('pos',x.poId).vendorId).name)},{h:'Project',k:x=>esc(proj(x.projectId).name)},{h:'Expected',k:x=>fmtD(x.expected)},{h:'Status',k:x=>bd(dlStatus(x))},{h:'Delay',k:x=>isLate(x)?`<span class="b bad">${lateDays(x)}d late</span>`:'<span class="mut sm">On track</span>'}],open.sort((a,b)=>a.expected.localeCompare(b.expected)))||empty('Nothing on the way')}</section>
+  <div class="grid g2e"><section class="rsec"><h3>Shortfalls and discrepancies</h3>${short.map(x=>{const p=byId('pos',x.poId);return`<div class="ract"><span class="b bad">Short</span><div class="grow"><b>${p.id} · ${esc(p.material.split(',')[0])}</b><div class="sm mut">${x.discrepancy?esc(x.discrepancy.type):`${x.recv} of ${p.qty} ${p.unit} received`}</div></div><button class="sm" data-act="goRef" data-id="deliveries|${x.id}">Open</button></div>`;}).join('')||empty('No shortfalls')}</section>
+  <section class="rsec"><h3>Delays by vendor</h3>${Object.entries(byV).sort((a,b)=>b[1].late-a[1].late).map(([v,o])=>`<div class="sbar ${o.late?'hot':''}"><span>${esc(vend(v).name)}</span><div class="bar"><i style="width:${o.n?Math.max(3,o.late/o.n*100):0}%"></i></div><b class="num">${o.late}/${o.n} late</b></div>`).join('')||empty('No deliveries')}</section></div>`;
+ },
+ projects(d,days,pid){
+  const P=orgProjects().filter(p=>!pid||p.id===pid);
+  return `<section class="rsec"><h3>Status by project</h3>${tbl([{h:'Project',k:p=>`<a class="lk" data-act="openProject" data-id="${p.id}">${esc(p.name)}</a><div class="xs mut">${esc(p.loc)}</div>`},{h:'Budget',n:1,k:p=>inrc(p.budget)},{h:'Ordered',n:1,k:p=>inrc(projStats(p).spend)},{h:'Open reqs',n:1,k:p=>projStats(p).open},{h:'Active RFQs',n:1,k:p=>projStats(p).rfq},{h:'Pending deliveries',n:1,k:p=>projStats(p).pend},{h:'Late',n:1,k:p=>projStats(p).late},{h:'Risk',k:p=>bd(projStats(p).risk)}],P)}</section>
+  ${P.map(p=>{const up=S.reqs.filter(r=>r.projectId===p.id&&!['Ordered','Closed'].includes(r.status)&&r.due<=addDays(7)).sort((a,b)=>a.due.localeCompare(b.due));return`<section class="rsec"><h3>${esc(p.name)}: needed in the next 7 days</h3>${up.map(r=>`<div class="ract">${bd(r.status)}<div class="grow"><b>${esc(r.material)}</b><div class="sm mut">${r.qty} ${r.unit} · needed by ${fmtD(r.due)} · ${esc(r.id)}</div></div><button class="sm" data-act="goRef" data-id="requirements|${r.id}">Open</button></div>`).join('')||'<p class="sm mut" style="margin:0">Nothing due in the next 7 days that is not already ordered.</p>'}</section>`;}).join('')}`;
+ }
+};
+function pReports(){
+ const rk=ui.rep||'exec',days=+(F('range')||90),pid=F('proj');
+ const R=REPORTS.find(r=>r[0]===rk)||REPORTS[0],d=repData(days,pid);
+ const body=REPBODY[R[0]](d,days,pid),sch=(S.repSched||{})[R[0]];
+ return head('Reports','Ready-made procurement reports with recommendations. Print, save as PDF, copy or schedule them.',`<select data-f="range" id="rRange" style="width:auto" aria-label="Period">${[[30,'Last 30 days'],[90,'Last 90 days'],[365,'Last 12 months']].map(x=>opt(x[0],x[1],days)).join('')}</select><select data-f="proj" id="rProj" style="width:auto" aria-label="Project">${opt('','All projects',pid)}${orgProjects().map(p=>opt(p.id,p.name,pid)).join('')}</select>`)+
+ `<div class="repw"><nav class="replist" aria-label="Reports">${REPORTS.map(([k,t,i,ds,sh])=>`<button class="repi ${k===R[0]?'on':''}" data-act="repPick" data-id="${k}" title="${t}: ${ds}" aria-pressed="${k===R[0]}">${ic(i)}${sh}</button>`).join('')}</nav>
+ <article class="card rdoc"><header class="rdh"><div><div class="xs mut">${esc(orgName())} · ${pid?esc(proj(pid).name):'All projects'} · ${fmtDL(d.from)} to ${fmtDL(TK())}</div><h2>${R[1]}</h2><p class="sm mut" style="margin:4px 0 0">${R[3]}. Generated ${fmtT(Date.now())} from workspace data.${sch?` Scheduled ${esc(sch.freq.toLowerCase())} on ${esc(sch.ch.join(' and '))} (simulated).`:''}</p></div><div class="row rbtns"><button class="sm" data-act="repCopy">${ic('copy')}Copy</button><button class="sm" data-act="repSchedule" data-id="${R[0]}">${ic('cal')}${sch?'Edit schedule':'Schedule'}</button><button class="sm pri" data-act="repPrint">${ic('print')}Print / PDF</button></div></header><div class="rdb">${body}</div></article></div>`;
+}
+
+const PAGES={reports:pReports,overview:pOverview,agents:pAgents,requirements:pRequirements,rfqs:pRfqs,vendors:pVendors,quotations:pQuotations,orders:pOrders,deliveries:pDeliveries,projects:pProjects,intelligence:pIntelligence,conversations:pConversations,integrations:pIntegrations};
 const DRAWERS={
  po:poDrawer,dl:dlDrawer,
  req:id=>{const r=byId('reqs',id);if(!r)return null;const f=S.rfqs.filter(x=>x.reqId===r.id),qs=S.quotes.filter(q=>q.reqId===r.id),ps=S.pos.filter(p=>p.reqId===r.id);
@@ -1818,6 +2029,28 @@ window.addEventListener('hashchange',()=>{const h=location.hash.slice(1);
  if(PAGES[h]){if(!Site.session()){Site.show('login');return;}if(ui.mode!=='app')Site.enter(h);else if(h!==ui.page)nav(h);}});
 $('#gsearch').addEventListener('focus',e=>searchResults(e.target.value));
 
+Object.assign(ICON,{report:'M5 3h10l4 4v14H5zM14 3v5h5M9 17v-4M12 17v-7M15 17v-2',layers:'M12 3l9 5-9 5-9-5zM3 13l9 5 9-5',target:'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zM12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 11.5v1',inr:'M7 4h10M7 9h10M9 4c4 0 6 2 6 5s-2 5-6 5H7l8 7'});
+function fuOne(id){
+ const p=id.split('|');
+ if(p[0]==='po'){const po=byId('pos',p[1]);if(!po)return null;const b=po.status,d=S.deliveries.find(x=>x.poId===po.id),bd0=d?d.dispatch:'';const res=AIService.simulateOrderFollowUp(po);applyFollowUp(po,res,'Order Follow-up Agent (simulated)');const ag=S.agents.follow;ag.done++;ag.last=Date.now();
+  const note=`${po.id}: ${b} → ${po.status}${d&&d.dispatch!==bd0?` · dispatch ${bd0} → ${d.dispatch}`:''}${res.next.eta?` · ETA ${res.next.eta}`:''}${res.next.delay?` · delayed ${res.next.delay} days, buyer alerted`:''}`;
+  agentLog('follow',res.next.delay?'warn':'ok',note);return{title:`Follow-up call · ${vend(po.vendorId).name}`,turns:res.turns,v:vend(po.vendorId).name,note};}
+ const f=byId('rfqs',p[1]),v=vend(p[2]);if(!f)return null;const res=AIService.simulateVendorCall(v,f);const call=recordCall(f,v,res.outcome,res.turns,res.dur);finalizeRfq(f);const ag=S.agents.rfq;ag.done++;ag.last=Date.now();
+ const got=S.quotes.some(q=>q.callId===call.id);const note=`${f.id}: ${v.name} ${got?'quoted, quote saved':call.outcome.toLowerCase()} · RFQ now ${f.status}`;
+ agentLog('rfq',got?'ok':'warn',note);return{title:`Quote follow-up · ${v.name}`,turns:res.turns,v:v.name,note};
+}
+Object.assign(A,{
+ repPick:id=>{ui.rep=id;renderView();window.scrollTo(0,0);},
+ repPrint(){document.body.classList.add('pr-rep');try{window.print();}catch(e){}setTimeout(()=>document.body.classList.remove('pr-rep'),800);toast('If no print dialog opened, download index.html and open it in your browser to print.','acc');},
+ repCopy(){const el=$('.rdoc');if(!el)return;const t=el.innerText.replace(/\n{3,}/g,'\n\n');const ok=()=>toast('Report copied as text');try{navigator.clipboard.writeText(t).then(ok,()=>Modal.open('Report text',`<textarea style="min-height:320px;font-size:12.5px" readonly>${esc(t)}</textarea>`));}catch(e){Modal.open('Report text',`<textarea style="min-height:320px;font-size:12.5px" readonly>${esc(t)}</textarea>`);}},
+ repSchedule:id=>{const R=REPORTS.find(r=>r[0]===id)||REPORTS[0];S.repSched=S.repSched||{};const cur=S.repSched[R[0]]||{freq:'Weekly, Monday 9:00 AM',ch:['WhatsApp'],to:[S.user]};
+  ui.modalOk=()=>{const ch=[...document.querySelectorAll('#schCh input:checked')].map(x=>x.value),to=[...document.querySelectorAll('#schTo input:checked')].map(x=>x.value);if(!ch.length||!to.length){$('#schErr').textContent='Pick at least one channel and one recipient.';return;}S.repSched[R[0]]={freq:$('#schF').value,ch,to};Modal.close();commit();toast(`${R[1]} scheduled (simulated)`);};
+  Modal.open(`Schedule: ${R[1]}`,`<label class="f">How often<select id="schF">${['Daily, 6:30 PM','Weekly, Monday 9:00 AM','Monthly, 1st at 9:00 AM'].map(x=>opt(x,x,cur.freq)).join('')}</select></label><div class="f">Send on<div class="chips" id="schCh">${['WhatsApp','Email'].map(c=>`<label class="chip"><input type="checkbox" value="${c}" ${cur.ch.includes(c)?'checked':''} style="margin-right:6px">${c}</label>`).join('')}</div></div><div class="f">Recipients<div class="chips" id="schTo">${S.users.map(u=>`<label class="chip"><input type="checkbox" value="${u.id}" ${cur.to.includes(u.id)?'checked':''} style="margin-right:6px">${esc(u.name)}</label>`).join('')}</div></div><div id="schErr" class="sm" style="color:var(--bad)" role="alert"></div><div class="note">${ic('info')}<span>In this demo, scheduled reports are saved but never sent.</span></div>`,`${S.repSched[R[0]]?'<button class="dng" data-act="repUnsched" data-id="'+R[0]+'">Remove schedule</button>':''}<button data-act="closeModal">Cancel</button><button class="pri" data-act="modalOk">Save schedule</button>`);},
+ repUnsched:id=>{if(S.repSched)delete S.repSched[id];Modal.close();commit();toast('Schedule removed');},
+ fuNow:id=>{const r=fuOne(id);if(!r){toast('That item is no longer open','bad');commit();return;}commit();convoModal(r.title,r.turns,r.v,esc(r.note));},
+ fuAll(){if(ui.busy.fuAll)return;const Q=fuQueue().filter(r=>r.late||r.due==='Now'||r.due<=TK());if(!Q.length)return;ui.busy.fuAll=true;renderView();let i=0,notes=[];
+  const step=()=>{if(i>=Q.length){ui.busy.fuAll=false;commit();Modal.open('Follow-ups complete',`<div class="row">${SIM}<span class="sm mut">${notes.length} vendor call${notes.length>1?'s':''} made, statuses updated</span></div><div class="list">${notes.map(n=>`<div><div class="ico a">${ic('phone')}</div><div class="grow sm">${esc(n)}</div></div>`).join('')}</div>`,`<button class="pri" data-act="closeModal">Done</button>`);return;}const r=fuOne(Q[i].id);if(r)notes.push(r.note);i++;Store.save();if(ui.page==='agents')renderView();setTimeout(step,500);};step();}
+});
 /* ============ Marketing site, login and session ============ */
 Object.assign(ICON,{shield:'M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z',zap:'M13 2 4 14h7l-1 8 9-12h-7z',lang:'M4 5h8M8 3v2M5.5 5c.5 3.5 3 6 6.5 7.5M10.5 5c-.5 3.5-3 6-6.5 7.5M13 21l4-10 4 10M14.5 17h5',layers:'M12 3 2 8l10 5 10-5zM2 13l10 5 10-5M2 18l10 5 10-5',hard:'M2 18h20M4 18v-3a8 8 0 0 1 16 0v3M10 7V4h4v3',build:'M3 21h18M5 21V7l7-4 7 4v14M9 21v-5h6v5M9 9h1M14 9h1M9 13h1M14 13h1',ruler:'M3 17 17 3l4 4L7 21zM7 13l2 2M10 10l2 2M13 7l2 2',inr:'M7 4h11M7 9h11M7 4c6 0 6 10 0 10h-1l8 7',lock:'M6 11h12v10H6zM8 11V7a4 4 0 0 1 8 0v4',mail:'M3 5h18v14H3zM3 6l9 7 9-7',target:'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM12 12h.01'});
 const LOGO='<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V9l8-5 8 5v11M9 20v-6h6v6"/></svg>';
