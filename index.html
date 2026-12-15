@@ -7,13 +7,13 @@
 <meta name="claude:search" content="BuildFlow AI is a product website and interactive demo for an AI procurement agent for construction and interior fit-out firms. It has an animated landing page with a crane drawing, a simulated vendor call, workflow steps and an ROI calculator, a demo login page, and the full procurement app behind it. It looks like a modern construction-tech SaaS site in navy and safety orange.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Funnel+Display:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#f5f6f8,#0c1016);--panel:light-dark(#fff,#141a23);--ink:light-dark(#0f172a,#e5e9f0);--muted:light-dark(#64748b,#94a3b8);--line:light-dark(#e6e8ec,#253041);--soft:light-dark(#f2f4f7,#1a222e);--nav:#0b1220;--navink:#a8b3c4;--acc:#ea580c;--acc-soft:light-dark(#fff1e7,#3a1c0b);--ok:light-dark(#15803d,#4ade80);--ok-soft:light-dark(#e7f6ec,#0f2a1a);--warn:light-dark(#b45309,#fbbf24);--warn-soft:light-dark(#fdf3e3,#33250b);--bad:light-dark(#dc2626,#f87171);--bad-soft:light-dark(#fdecec,#3a1515);--info:light-dark(#1d4ed8,#93b4ff);--info-soft:light-dark(#eaf0ff,#152240);--sh:0 1px 2px rgba(15,23,42,.05),0 1px 3px rgba(15,23,42,.04)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
-h1,h2,h3,h4{margin:0;line-height:1.2}
+h1,h2,h3,h4{margin:0;line-height:1.2;font-family:'Funnel Display',Inter,system-ui,sans-serif;letter-spacing:-.01em}
 .i{width:16px;height:16px;flex:none}
 .hidden{display:none!important}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
@@ -67,12 +67,12 @@ h1,h2,h3,h4{margin:0;line-height:1.2}
 <style>
 /* ===== Marketing site + login ===== */
 .site{color-scheme:light;background:#f3f4f6;color:#0b1220;font:16px/1.6 Inter,system-ui,-apple-system,sans-serif;min-height:100vh;overflow-x:clip}
-.site h1,.site h2,.site h3{font-family:'Space Grotesk',Inter,sans-serif;letter-spacing:-.02em;font-weight:600}
+.site h1,.site h2,.site h3{font-family:'Funnel Display',Inter,sans-serif;letter-spacing:-.02em;font-weight:600}
 .lw{max-width:1200px;margin:0 auto;padding:0 20px}
 .lnav{position:fixed;top:0;left:0;right:0;z-index:40;transition:background .25s,box-shadow .25s}
 .lnav.solid{background:rgba(11,18,32,.93);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);box-shadow:0 1px 0 rgba(255,255,255,.07)}
 .lnav-in{display:flex;align-items:center;gap:24px;height:70px}
-.lbrand{display:flex;gap:10px;align-items:center;color:#fff;font-weight:700;font-family:'Space Grotesk',sans-serif;font-size:19px;text-decoration:none;cursor:pointer}
+.lbrand{display:flex;gap:10px;align-items:center;color:#fff;font-weight:700;font-family:'Funnel Display',Inter,sans-serif;font-size:19px;text-decoration:none;cursor:pointer}
 .llinks{display:flex;gap:24px;margin-left:16px}
 .llinks a{color:#c6cfdc;text-decoration:none;font-size:14.5px;cursor:pointer;transition:color .15s}
 .llinks a:hover{color:#fff}
@@ -89,8 +89,9 @@ h1,h2,h3,h4{margin:0;line-height:1.2}
 .site .lb.big{min-height:52px;padding:0 24px;font-size:16px}
 .site .lb.full{width:100%}
 .site .lb:disabled{opacity:.6;cursor:wait}
-@media(max-width:900px){.llinks{display:none}}
-.lhero{background:#0b1220;color:#fff;position:relative;overflow:hidden;padding:128px 0 80px}
+@media(max-width:900px){.lnav{background:rgba(11,18,32,.93);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}.lnav-in{flex-wrap:wrap;height:auto;padding-top:12px;gap:10px 16px}.llinks{order:3;display:flex;width:100%;margin:0 -20px;padding:2px 20px 10px;gap:20px;overflow-x:auto;scrollbar-width:none}.llinks::-webkit-scrollbar{display:none}.llinks a{white-space:nowrap;font-size:14px}.llinks a.on::after{bottom:4px}.lhero{padding-top:150px}}
+.lhero{background:#0b1220;color:#fff;position:relative;overflow:hidden;padding:112px 0 64px;min-height:calc(100vh - 60px);min-height:calc(100svh - 60px);display:flex;align-items:center;box-sizing:border-box}
+.lhero>.lw{width:100%}
 .bp{background-image:linear-gradient(rgba(148,163,184,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(148,163,184,.08) 1px,transparent 1px),linear-gradient(rgba(148,163,184,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(148,163,184,.035) 1px,transparent 1px);background-size:96px 96px,96px 96px,24px 24px,24px 24px}
 .lhero .glow{position:absolute;width:680px;height:680px;right:-160px;top:-160px;background:radial-gradient(circle,rgba(234,88,12,.24),transparent 62%);pointer-events:none}
 .lhg{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);gap:40px;align-items:center;position:relative}
@@ -159,19 +160,24 @@ h1,h2,h3,h4{margin:0;line-height:1.2}
 .ls.dark .lsub{color:#a9b4c4}
 .lkick{display:inline-flex;align-items:center;gap:10px;font-size:14px;font-weight:600;color:#ea580c;margin-bottom:14px}
 .lkick::before{content:"";width:24px;height:2px;background:#ea580c}
-.rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease;transition-delay:var(--rd,0s)}
+.rv{opacity:0;transform:translateY(16px);transition:opacity .5s ease,transform .5s ease;transition-delay:var(--rd,0s)}
+.site .ls,.site .lhero{scroll-margin-top:0}
+.llinks a.on{color:#fff}
+.llinks a{position:relative}
+.llinks a.on::after{content:'';position:absolute;left:0;right:0;bottom:-8px;height:2px;border-radius:2px;background:#ea580c}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
 .rv.in{opacity:1;transform:none}
 .lg2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
 @media(max-width:980px){.lg2{grid-template-columns:minmax(0,1fr);gap:40px}}
 .lstats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:30px}
 .lstat{background:#f6f7f9;border:1px solid #e3e6eb;border-radius:16px;padding:20px}
-.lstat b{display:block;font-family:'Space Grotesk',sans-serif;font-size:clamp(30px,3.4vw,40px);line-height:1;color:#0b1220;margin-bottom:8px}
+.lstat b{display:block;font-family:'Funnel Display',Inter,sans-serif;font-size:clamp(30px,3.4vw,40px);line-height:1;color:#0b1220;margin-bottom:8px}
 .lstat span{color:#5b6678;font-size:14.5px}
 .lstat.hot b{color:#ea580c}
 .lnote{font-size:13px;color:#7b8596;margin-top:14px}
 .chaos{position:relative;background:#0b1220;border-radius:30px;padding:16px;max-width:380px;margin:0 auto;box-shadow:0 30px 70px rgba(11,18,32,.35);border:9px solid #1c2638;height:520px;overflow:hidden}
 .chaos-h{display:flex;justify-content:space-between;color:#94a3b8;font-size:12px;padding:2px 6px 12px}
-.chaos-badge{position:absolute;top:56px;right:18px;background:#dc2626;color:#fff;font-weight:700;font-family:'Space Grotesk',sans-serif;border-radius:999px;padding:6px 14px;font-size:16px;box-shadow:0 10px 24px rgba(220,38,38,.45);animation:lbump 2s infinite;z-index:2}
+.chaos-badge{position:absolute;top:56px;right:18px;background:#dc2626;color:#fff;font-weight:700;font-family:'Funnel Display',Inter,sans-serif;border-radius:999px;padding:6px 14px;font-size:16px;box-shadow:0 10px 24px rgba(220,38,38,.45);animation:lbump 2s infinite;z-index:2}
 @keyframes lbump{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}
 .nt{display:flex;gap:10px;align-items:flex-start;background:rgba(255,255,255,.07);color:#e5e9f0;border-radius:14px;padding:10px 12px;margin-bottom:8px;font-size:13px;animation:lnt 10s ease-in-out infinite;animation-delay:var(--nd);opacity:0}
 @keyframes lnt{0%{opacity:0;transform:translateY(-14px) scale(.98)}5%,82%{opacity:1;transform:none}92%,100%{opacity:0}}
@@ -206,7 +212,7 @@ h1,h2,h3,h4{margin:0;line-height:1.2}
 .lphone{max-width:400px;margin:0 auto;background:#fff;border-radius:30px;border:10px solid #1c2638;box-shadow:0 30px 70px rgba(0,0,0,.4);overflow:hidden;color:#0b1220}
 .ph-h{background:#0b1220;color:#fff;padding:14px 16px;display:flex;gap:10px;align-items:center}
 .ph-h small{display:block;color:#94a3b8;font-size:11.5px}
-.ph-t{margin-left:auto;font-family:'Space Grotesk',sans-serif;font-size:19px}
+.ph-t{margin-left:auto;font-family:'Funnel Display',Inter,sans-serif;font-size:19px}
 .ph-wave{display:flex;gap:3px;align-items:center;height:26px;padding:0 16px;background:#0b1220}
 .ph-wave i{flex:1;background:#fb923c;border-radius:2px;height:20%;animation:lwv 1s ease-in-out infinite}
 .ph-tx{height:270px;overflow:hidden;padding:14px;display:flex;flex-direction:column;gap:8px;justify-content:flex-end;background:#f4f5f7}
@@ -239,22 +245,130 @@ h1,h2,h3,h4{margin:0;line-height:1.2}
 .ast{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;color:#15803d;background:#e7f6ec;border-radius:999px;padding:3px 10px;margin-top:16px}
 .ast::before{content:"";width:6px;height:6px;border-radius:50%;background:#16a34a}
 .lmock{background:#0b1220;border-radius:20px;padding:10px;box-shadow:0 40px 80px rgba(11,18,32,.28);margin-top:48px}
-.lmock-bar{display:flex;gap:6px;padding:4px 6px 10px}
+.lmock-bar{display:flex;gap:6px;padding:4px 6px 10px;align-items:center}
+.lmock-url{margin-left:14px;flex:1;min-width:0;font-size:12px;color:#7c8799;background:#111a2b;border-radius:6px;padding:4px 10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lmock-url b{color:#e2e8f0;font-weight:500}
+.lmock-open{display:inline-flex;align-items:center;gap:6px;background:#ea580c;color:#fff;border:0;border-radius:7px;font:600 12px Inter,sans-serif;padding:6px 11px;cursor:pointer;white-space:nowrap}
+.lmock-open:hover{background:#c2410c}
+.lmock-open .i{width:13px;height:13px}
+.lmock-sd button{display:flex;gap:8px;align-items:center;width:100%;text-align:left;background:none;border:0;color:#a8b3c4;font:500 12px Inter,sans-serif;padding:6px 8px;border-radius:6px;cursor:pointer;min-height:0}
+.lmock-sd button span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lmock-sd button:hover{background:rgba(255,255,255,.06);color:#fff}
+.lmock-sd button.on{background:rgba(255,255,255,.12);color:#fff;box-shadow:inset 2px 0 0 #ea580c}
+.lmock-sd button:focus-visible,.lmock-tabs button:focus-visible{outline:2px solid #ea580c;outline-offset:1px}
+.lmock-tabs{display:none;gap:6px;overflow-x:auto;padding:0 4px 10px;scrollbar-width:none}
+.lmock-tabs::-webkit-scrollbar{display:none}
+.lmock-tabs button{flex:none;background:#162033;border:1px solid #243049;color:#cbd5e1;border-radius:999px;font:500 12px Inter,sans-serif;padding:6px 11px;cursor:pointer;white-space:nowrap}
+.lmock-tabs button.on{background:#ea580c;border-color:#ea580c;color:#fff}
+.lmock-mn{transition:opacity .18s ease,transform .18s ease}
+.lmock-mn.sw{opacity:0;transform:translateY(6px)}
+.lmock-in{height:492px;min-height:0}
+.lmock-mn{overflow:auto;scrollbar-width:thin}
+.lmock-hint{display:flex;gap:6px;align-items:center;justify-content:center;color:#5b6678;font-size:13.5px;margin:14px 0 0}
+.lmock-hint .i{width:15px;height:15px;color:#ea580c}
+.mh{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.mh b{display:block;font-size:16px;font-family:'Funnel Display',Inter,sans-serif}
+.mh span{display:block;font-size:11.5px;color:#64748b;margin-top:1px}
+.mbtn{font-style:normal;background:#0b1220;color:#fff;font-size:11px;font-weight:600;padding:6px 10px;border-radius:7px;white-space:nowrap}
+.mtw{background:#fff;border:1px solid #e6e8ec;border-radius:10px;overflow:auto}
+.mt{width:100%;border-collapse:collapse;font-size:12px}
+.mt th{text-align:left;font-weight:600;color:#64748b;font-size:11px;padding:9px 12px;background:#fafbfc;border-bottom:1px solid #eef0f3;white-space:nowrap}
+.mt td{padding:9px 12px;border-bottom:1px solid #f1f3f6;white-space:nowrap}
+.mt tr:last-child td{border-bottom:0}
+.mt .r{text-align:right}
+.mp{font-style:normal;font-size:10.5px;font-weight:600;padding:2px 8px;border-radius:999px;background:#eef1f5;color:#475569;white-space:nowrap}
+.mp.ok2{background:#e7f6ec;color:#15803d}.mp.wn2{background:#fdf3e3;color:#b45309}.mp.ac2{background:#fff1e7;color:#c2410c}
+.bad2{background:#fdecec;color:#b91c1c}
+.mrow em.bad2{background:#fdecec;color:#b91c1c}
+.mmut{color:#64748b;font-size:11.5px}
+.mb{font-weight:600}
+.mrr{display:inline-flex;gap:8px;align-items:center;flex:none}
+.mrow0{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.mrow0 b{display:flex;gap:6px;align-items:center;font-size:13px}
+.mrow0 .i{width:14px;height:14px;color:#ea580c}
+.mbar{display:inline-block;height:6px;border-radius:99px;background:#eef0f3;overflow:hidden;width:100%;vertical-align:middle}
+.mbar i{display:block;height:100%;background:#0b1220;border-radius:99px}
+.mcards3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.mpj{display:grid;gap:6px}
+.mpj-b{display:flex;justify-content:space-between;font-size:11.5px;margin-top:4px}
+.mpj-s{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:4px}
+.mpj-s b{display:block;font-size:18px;font-family:'Funnel Display',Inter,sans-serif}
+.mpj-s span{font-size:11px;color:#64748b}
+.mchips{display:flex;gap:6px;flex-wrap:wrap}
+.mchips i{font-style:normal;font-size:11.5px;background:#fff;border:1px solid #e6e8ec;border-radius:999px;padding:4px 10px;color:#475569}
+.mchips i.on{background:#0b1220;border-color:#0b1220;color:#fff}
+.mvc{display:inline-flex;align-items:center;gap:8px;min-width:120px}
+.mvc .mbar{width:60px}
+.mvc .mbar i{background:#ea580c}
+.mcall{display:grid;gap:8px}
+.mbub{max-width:78%;font-size:12px;line-height:1.45;padding:8px 11px;border-radius:12px}
+.mbub.v{background:#f1f3f6;justify-self:start;border-bottom-left-radius:4px}
+.mbub.a{background:#fff1e7;justify-self:end;border-bottom-right-radius:4px}
+.msc{display:inline-block;min-width:30px;text-align:center;border-radius:6px;padding:2px 6px;font-size:12px}
+.msc.g{background:#e7f6ec;color:#15803d}.msc.a{background:#fdf3e3;color:#b45309}.msc.r{background:#fdecec;color:#b91c1c}
+.mq{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.mq .lmock-c{position:relative;display:grid;gap:4px}
+.mq .lmock-c.rec{border:2px solid #ea580c}
+.mrec{position:absolute;top:-10px;left:12px;background:#ea580c;color:#fff;font-size:10.5px;font-weight:600;padding:2px 8px;border-radius:999px}
+.mq-p{font:700 20px 'Funnel Display',Inter,sans-serif;margin:4px 0 6px}
+.mq-p span{display:block;font:400 11px Inter,sans-serif;color:#64748b}
+.mnote{display:flex;gap:8px;align-items:flex-start;font-size:12px;background:#fff;border:1px solid #e6e8ec;border-radius:10px;padding:10px 12px;color:#334155}
+.mnote .i{width:15px;height:15px;color:#ea580c;flex:none;margin-top:1px}
+.mflow{display:flex;gap:0;margin-top:14px}
+.mflow span{flex:1;display:grid;justify-items:center;gap:6px;font-size:10.5px;color:#94a3b8;position:relative;text-align:center}
+.mflow span::before{content:'';position:absolute;top:6px;left:-50%;width:100%;height:2px;background:#e2e8f0;z-index:0}
+.mflow span:first-child::before{display:none}
+.mflow i{width:14px;height:14px;border-radius:50%;background:#e2e8f0;position:relative;z-index:1}
+.mflow span.d{color:#0b1220}.mflow span.d i{background:#0b1220}.mflow span.d::before{background:#0b1220}
+.mflow span.c i{background:#ea580c;box-shadow:0 0 0 4px #ffe4d1}
+.mconv{display:grid;grid-template-columns:220px minmax(0,1fr);gap:10px;min-height:300px}
+.mlist{background:#fff;border:1px solid #e6e8ec;border-radius:10px;overflow:hidden}
+.mlist div{position:relative;padding:10px 12px;border-bottom:1px solid #f1f3f6;display:grid;gap:2px}
+.mlist div.on{background:#fff7f1;box-shadow:inset 3px 0 0 #ea580c}
+.mlist b{font-size:12px}.mlist span{font-size:11px;color:#64748b;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mlist i{position:absolute;right:10px;top:10px;font-style:normal;font-size:10.5px;color:#94a3b8}
+.mthread{background:#fff;border:1px solid #e6e8ec;border-radius:10px;padding:12px;display:grid;gap:8px;align-content:start}
+.mwa{display:flex;gap:8px;align-items:flex-start;background:#e7f6ec;border-radius:10px;padding:9px 11px;font-size:12px;color:#14532d;line-height:1.45}
+.mwa .i{width:15px;height:15px;color:#16a34a;flex:none;margin-top:1px}
+.mhb{display:grid;gap:10px;margin-top:12px}
+.mhb div{display:grid;grid-template-columns:80px minmax(0,1fr) 30px;gap:10px;align-items:center;font-size:12px}
+.mhb b{text-align:right;font-weight:600}
+.mhb .mbar{height:10px}
+.mins{display:flex;gap:8px;align-items:flex-start;font-size:12px;padding:9px 0;border-bottom:1px solid #eef0f3;line-height:1.45}
+.mins:last-child{border-bottom:0}
+.mins .i{width:14px;height:14px;color:#ea580c;flex:none;margin-top:2px}
+.mset{display:grid;gap:4px}
+.mic{width:30px;height:30px;border-radius:8px;background:#fff1e7;display:grid;place-items:center}
+.mic .i{width:16px;height:16px;color:#ea580c}
+.mtog{width:32px;height:18px;border-radius:99px;background:#cbd5e1;position:relative}
+.mtog i{position:absolute;top:2px;left:2px;width:14px;height:14px;border-radius:50%;background:#fff;transition:left .2s}
+.mtog.on{background:#16a34a}.mtog.on i{left:16px}
+@media(max-width:1100px){.mcards3,.mq{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.lmock-tabs{display:flex}.lmock-in{height:520px}.lmock-url{display:none}.lmock-bar{justify-content:flex-start}.lmock-open{margin-left:auto}.mcards3,.mq,.mconv{grid-template-columns:minmax(0,1fr)}.mlist{display:none}.mh .mbtn{display:none}}
+
 .lmock-bar i{width:10px;height:10px;border-radius:50%;background:#334155}
-.lmock-in{background:#f5f6f8;border-radius:12px;display:grid;grid-template-columns:180px minmax(0,1fr);min-height:420px;overflow:hidden}
-.lmock-sd{background:#0b1220;padding:14px 10px;display:grid;gap:4px;align-content:start;border-right:1px solid #1c2638}
-.lmock-sd span{display:flex;gap:8px;align-items:center;color:#a8b3c4;font-size:12px;padding:7px 8px;border-radius:6px}
-.lmock-sd span.on{background:rgba(255,255,255,.1);color:#fff}
+.lmock-in{background:#f5f6f8;border-radius:12px;display:grid;grid-template-columns:206px minmax(0,1fr);min-height:420px;overflow:hidden}
+.lmock-sd{background:#0b1220;padding:12px 10px;display:grid;gap:2px;align-content:start;border-right:1px solid #1c2638;overflow:auto}
+.lmock-sd .i{flex:none}
 .lmock-sd .i{width:13px;height:13px}
 .lmock-mn{padding:16px;display:grid;gap:12px;align-content:start}
 .lmock-k{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
 .lmock-k div{background:#fff;border:1px solid #e6e8ec;border-radius:10px;padding:10px 12px}
 .lmock-k small{color:#64748b;font-size:11px;display:block}
-.lmock-k b{font-family:'Space Grotesk',sans-serif;font-size:24px}
+.lmock-k b{font-family:'Funnel Display',Inter,sans-serif;font-size:24px}
 .lmock-k .hot b{color:#ea580c}
 .lmock-g{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:10px}
 .lmock-c{background:#fff;border:1px solid #e6e8ec;border-radius:10px;padding:12px}
 .lmock-c small{font-weight:600;font-size:12px}
+.lmock-a{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.lmock-a>div{background:#fff;border:1px solid #e6e8ec;border-radius:10px;padding:12px;display:grid;gap:6px}
+.lmock-a .ah{display:flex;gap:8px;align-items:center;font-size:12px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lmock-a .ah .i{flex:none;width:15px;height:15px;color:#ea580c}
+.lmock-a p{margin:0;font-size:11.5px;color:#5b6678;line-height:1.4}
+.lmock-a em{font-style:normal;font-size:10.5px;font-weight:600;color:#15803d;display:flex;gap:5px;align-items:center}
+.lmock-a em::before{content:'';width:6px;height:6px;border-radius:50%;background:currentColor}
+.lmock-a em.w{color:#c2410c}
+@media(max-width:1100px){.lmock-a{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .bars2{display:flex;align-items:flex-end;gap:6px;height:150px;margin-top:12px}
 .bars2 i{flex:1;background:#ea580c;border-radius:4px 4px 0 0;height:4%;transition:height 1.2s cubic-bezier(.2,.8,.2,1);transition-delay:var(--bd)}
 .bars2 i:nth-child(3n+2){background:#0b1220}
@@ -272,6 +386,24 @@ h1,h2,h3,h4{margin:0;line-height:1.2}
 .mod b{display:block;margin:10px 0 4px;font-size:15px}
 .mod span{font-size:13px;color:#5b6678}
 .lcenter{text-align:center;margin-top:36px}
+.lprice{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:44px;align-items:stretch}
+.pc{position:relative;display:flex;flex-direction:column;background:#fff;border:1px solid #e3e6eb;border-radius:20px;padding:30px 28px}
+.pc.hot{background:#0b1220;color:#fff;border-color:#0b1220;box-shadow:0 24px 60px rgba(11,18,32,.25)}
+.pc-tag{position:absolute;top:-12px;left:28px;background:#ea580c;color:#fff;font-size:12.5px;font-weight:600;padding:5px 11px;border-radius:999px}
+.pc h3{font-size:22px;margin:0}
+.pc-d{margin:6px 0 0;color:#5b6678;font-size:15px}
+.pc.hot .pc-d,.pc.hot .pc-p span{color:#a9b4c4}
+.pc-p{margin:22px 0 20px;padding-bottom:20px;border-bottom:1px solid #e3e6eb}
+.pc.hot .pc-p{border-color:#ffffff1f}
+.pc-p b{display:block;font:700 40px/1.05 'Funnel Display',Inter,sans-serif;letter-spacing:-.02em}
+.pc-p span{display:block;font-size:14px;color:#5b6678;margin-top:6px}
+.pc ul{list-style:none;margin:0 0 26px;padding:0;display:grid;gap:11px;font-size:15px}
+.pc li{display:flex;gap:10px;align-items:flex-start}
+.pc li .i{color:#ea580c;flex:none;margin-top:2px;width:17px;height:17px}
+.pc .lb{margin-top:auto;width:100%}
+.pc-note{text-align:center;color:#5b6678;font-size:14px;margin:26px 0 0}
+@media(max-width:980px){.lprice{grid-template-columns:minmax(0,1fr);max-width:520px;margin-left:auto;margin-right:auto}}
+
 .chn{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:44px}
 @media(max-width:860px){.chn{grid-template-columns:minmax(0,1fr)}}
 .chn>div{border:1px solid rgba(255,255,255,.12);border-radius:20px;padding:26px;background:rgba(255,255,255,.03)}
@@ -285,15 +417,15 @@ h1,h2,h3,h4{margin:0;line-height:1.2}
 .roi-in{background:#fff;border:1px solid #e3e6eb;border-radius:20px;padding:26px;display:grid;gap:24px}
 .rl{display:grid;gap:8px}
 .rl .top{display:flex;justify-content:space-between;gap:10px;font-size:15px}
-.rl .top b{font-family:'Space Grotesk',sans-serif;font-size:19px;color:#ea580c;white-space:nowrap}
+.rl .top b{font-family:'Funnel Display',Inter,sans-serif;font-size:19px;color:#ea580c;white-space:nowrap}
 .site input[type=range]{width:100%;accent-color:#ea580c;min-height:28px;border:0;padding:0;background:transparent}
 .roi-out{background:#0b1220;color:#fff;border-radius:20px;padding:30px;display:grid;gap:20px;align-content:start}
 .roi-out small.l{color:#94a3b8;font-size:14px}
-.roi-big{font-family:'Space Grotesk',sans-serif;font-size:clamp(42px,5vw,64px);line-height:1;color:#fb923c}
+.roi-big{font-family:'Funnel Display',Inter,sans-serif;font-size:clamp(42px,5vw,64px);line-height:1;color:#fb923c}
 .roi-k{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .roi-k div{background:rgba(255,255,255,.06);border-radius:12px;padding:12px 14px}
 .roi-k small{color:#94a3b8;display:block;font-size:12.5px}
-.roi-k b{font-family:'Space Grotesk',sans-serif;font-size:22px}
+.roi-k b{font-family:'Funnel Display',Inter,sans-serif;font-size:22px}
 .roi-bars{display:grid;gap:10px}
 .roi-bars .bl2{display:flex;justify-content:space-between;font-size:13px;color:#a9b4c4;margin-bottom:4px}
 .roi-bars .tr2{height:10px;border-radius:5px;background:rgba(255,255,255,.08);overflow:hidden}
@@ -333,7 +465,7 @@ h1,h2,h3,h4{margin:0;line-height:1.2}
 @media(max-width:900px){.login{grid-template-columns:minmax(0,1fr)}.lg-art{display:none!important}}
 .lg-art{background:#0b1220;color:#fff;position:relative;overflow:hidden;padding:36px 44px;display:flex;flex-direction:column;justify-content:space-between;gap:24px}
 .lg-art .bld{position:absolute;right:-60px;bottom:-30px;width:78%;height:auto;opacity:.95}
-.lg-q{font-family:'Space Grotesk',sans-serif;font-size:clamp(28px,3vw,40px);line-height:1.12;max-width:480px;position:relative;margin:0}
+.lg-q{font-family:'Funnel Display',Inter,sans-serif;font-size:clamp(28px,3vw,40px);line-height:1.12;max-width:480px;position:relative;margin:0}
 .lg-live{position:relative;display:grid;gap:10px;max-width:380px}
 .lg-live div{display:flex;gap:10px;align-items:center;background:rgba(15,24,40,.85);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:10px 12px;font-size:13.5px;animation:lin .5s ease both}
 .lg-live .i{color:#fb923c}
@@ -2051,6 +2183,53 @@ Object.assign(A,{
  fuAll(){if(ui.busy.fuAll)return;const Q=fuQueue().filter(r=>r.late||r.due==='Now'||r.due<=TK());if(!Q.length)return;ui.busy.fuAll=true;renderView();let i=0,notes=[];
   const step=()=>{if(i>=Q.length){ui.busy.fuAll=false;commit();Modal.open('Follow-ups complete',`<div class="row">${SIM}<span class="sm mut">${notes.length} vendor call${notes.length>1?'s':''} made, statuses updated</span></div><div class="list">${notes.map(n=>`<div><div class="ico a">${ic('phone')}</div><div class="grow sm">${esc(n)}</div></div>`).join('')}</div>`,`<button class="pri" data-act="closeModal">Done</button>`);return;}const r=fuOne(Q[i].id);if(r)notes.push(r.note);i++;Store.save();if(ui.page==='agents')renderView();setTimeout(step,500);};step();}
 });
+/* ---- Platform preview on the home page: clickable sidebar, static sample screens ---- */
+const MOCK_NAV=[['overview','home','Overview'],['projects','folder','Projects'],['requirements','clip','Purchase Requirements'],['rfqs','send','RFQ Management'],['vendors','store','Vendors'],['quotations','file','Quotations'],['orders','cart','Purchase Orders'],['deliveries','truck','Deliveries'],['agents','bot','AI Agents'],['conversations','chat','Conversations'],['intelligence','chart','Procurement Intelligence'],['reports','report','Reports'],['integrations','gear','Settings']];
+const mPill=(t,c)=>`<em class="mp ${c||''}">${t}</em>`;
+const mTbl=(cols,rows)=>`<div class="mtw"><table class="mt"><thead><tr>${cols.map(c=>`<th${c[0]==='>'?' class="r"':''}>${c.replace(/^>/,'')}</th>`).join('')}</tr></thead><tbody>${rows.map(r=>`<tr>${r.map((c,i)=>`<td${cols[i][0]==='>'?' class="r"':''}>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+const mHead=(t,sub,btn)=>`<div class="mh"><div><b>${t}</b><span>${sub}</span></div>${btn?`<i class="mbtn">${btn}</i>`:''}</div>`;
+const mKpi=list=>`<div class="lmock-k">${list.map(([l,v,hot])=>`<div class="${hot?'hot':''}"><small>${l}</small><b>${v}</b></div>`).join('')}</div>`;
+const mBar=(p,c)=>`<span class="mbar"><i style="width:${p}%;${c?'background:'+c:''}"></i></span>`;
+const MOCK={
+ overview:()=>mKpi([['Active RFQs','12'],['Quotes received','47'],['Pending approvals','3',1],['Savings vs highest','₹4.2 L']])+
+  `<div class="lmock-g"><div class="lmock-c"><small>Procurement activity · last 12 days</small><div class="bars2">${[38,52,44,70,58,82,64,90,72,96,80,88].map((h,i)=>`<i style="--h:${h}%;--bd:${i*.05}s;background:${i%3===2?'#94a3b8':i%3===1?'#0b1220':'#ea580c'}"></i>`).join('')}</div></div><div class="lmock-c"><small>Live deliveries</small>${[['PO-0012 · Switches','Dispatched','ac2'],['PO-0009 · Cement','Delayed','wn2'],['PO-0007 · Plywood','Delivered','ok2'],['PO-0011 · Cable','In transit','ac2'],['PO-0005 · Gypsum','Delivered','ok2']].map(([a,b,c])=>`<div class="mrow"><span>${a}</span><em class="${c}">${b}</em></div>`).join('')}</div></div>`+
+  `<div class="lmock-a">${[['send','RFQ Agent','Calling 5 vendors for 500 modular switches','Running',''],['file','Quotation Agent','3 quotes compared on landed cost','Recommendation ready',''],['phone','Follow-up Agent','PO-0009 cement: vendor reports 1-day delay','Escalated','w'],['truck','Delivery Agent','PO-0012 ETA 11:00 AM, supervisor notified','On track','']].map(([n,t,d,st,c])=>`<div><div class="ah">${ic(n)}${t}</div><p>${d}</p><em class="${c}">${st}</em></div>`).join('')}</div>`,
+ projects:()=>mHead('Projects','Spend, open needs and delivery risk per site','New project')+
+  `<div class="mcards3">${[['Corporate office fit-out','BKC, Mumbai',62,'₹1.8 Cr','₹1.12 Cr',6,1,'Low','ok2'],['Retail flagship, Phoenix','Lower Parel, Mumbai',81,'₹74 L','₹60 L',3,2,'Medium','wn2'],['Hotel lobby refurbishment','Andheri East, Mumbai',38,'₹2.4 Cr','₹91 L',9,0,'Low','ok2']].map(([n,l,p,b,sp,o,late,r,c])=>`<div class="lmock-c mpj"><div class="mrow0"><b>${n}</b>${mPill(r+' risk',c)}</div><span class="mmut">${l}</span><div class="mpj-b"><span>${sp} of ${b}</span><span>${p}%</span></div>${mBar(p,p>75?'#ea580c':'')}<div class="mpj-s"><div><b>${o}</b><span>Open needs</span></div><div><b>${late}</b><span>Late deliveries</span></div></div></div>`).join('')}</div>`+
+  `<div class="lmock-c"><small>Needed in the next 7 days</small>${[['500 × modular switch plates','Corporate office fit-out','Tomorrow','In RFQ','ac2'],['120 bags OPC 53 cement','Hotel lobby refurbishment','Thu, 17 Dec','Ordered','ok2'],['80 sheets 18 mm BWP plywood','Retail flagship, Phoenix','Sat, 19 Dec','Open','wn2']].map(([a,b,d,s,c])=>`<div class="mrow"><span><b class="mb">${a}</b><span class="mmut"> · ${b}</span></span><span class="mrr"><span class="mmut">${d}</span><em class="${c}">${s}</em></span></div>`).join('')}</div>`,
+ requirements:()=>mHead('Purchase Requirements','From WhatsApp, voice notes, BOQs or typed in','New requirement')+
+  `<div class="mchips">${['All · 18','Open · 6','In RFQ · 5','Ordered · 7'].map((c,i)=>`<i class="${i?'':'on'}">${c}</i>`).join('')}</div>`+
+  mTbl(['ID','Material','>Qty','Project','Needed by','Source','Status'],[['REQ-1042','Modular switch plates, 6A','500 nos','Corporate office','Tomorrow','WhatsApp',mPill('In RFQ','ac2')],['REQ-1041','BWP plywood, 18 mm','80 sheets','Retail flagship','19 Dec','Voice note',mPill('Open','wn2')],['REQ-1040','OPC 53 cement','120 bags','Hotel lobby','17 Dec','BOQ upload',mPill('Ordered','ok2')],['REQ-1039','Gypsum board, 12.5 mm','300 sheets','Corporate office','21 Dec','Typed',mPill('In RFQ','ac2')],['REQ-1038','FR copper cable, 2.5 sq mm','40 coils','Hotel lobby','22 Dec','WhatsApp',mPill('Open','wn2')],['REQ-1037','Vitrified tiles, 600×600','1,200 sq ft','Retail flagship','24 Dec','BOQ upload',mPill('Ordered','ok2')]]),
+ rfqs:()=>mHead('RFQ Management','The AI agent calls each vendor and records the quote','New RFQ')+
+  mTbl(['RFQ','Material','Vendors called','Quotes','Deadline','Status'],[['RFQ-0318','Modular switch plates',`<span class="mvc">${mBar(80)}4 of 5</span>`,'3','Today, 6 PM',mPill('Calling vendors','ac2')],['RFQ-0317','Gypsum board, 12.5 mm',`<span class="mvc">${mBar(100)}4 of 4</span>`,'4','Tomorrow',mPill('Ready to compare','ok2')],['RFQ-0316','FR copper cable',`<span class="mvc">${mBar(60)}3 of 5</span>`,'2','18 Dec',mPill('Awaiting quotes','wn2')],['RFQ-0315','BWP plywood, 18 mm',`<span class="mvc">${mBar(100)}3 of 3</span>`,'3','Closed',mPill('Decided','ok2')]])+
+  `<div class="lmock-c mcall"><div class="mrow0"><b>${ic('phone')}Live call · Shree Electricals</b>${mPill('Simulated','ac2')}</div><div class="mbub v">Ji, 6A switch plate ka rate ₹142 per piece, GST alag. Delivery 4 din mein.</div><div class="mbub a">Thank you. Is the rate valid till Friday, and does it include unloading at site?</div><div class="mbub v">Haan, Friday tak valid. Unloading included hai.</div></div>`,
+ vendors:()=>mHead('Vendors','Scored from real response, price and delivery history','Add vendor')+
+  mTbl(['Vendor','Categories','>Response','>On-time','>Score',''],[['Shree Electricals','Electrical, Lighting','94%','91%','<b class="msc g">92</b>',mPill('Preferred','ac2')],['Mahalaxmi Plywood','Plywood, Laminates','88%','86%','<b class="msc g">88</b>',''],['Om Sai Cement Depot','Cement, Aggregates','90%','72%','<b class="msc a">79</b>',mPill('Review','wn2')],['Gyproc Distributors','Gypsum, Ceiling','85%','93%','<b class="msc g">89</b>',mPill('Preferred','ac2')],['Patel Cables','Cables, Wires','52%','80%','<b class="msc r">68</b>',mPill('Review','wn2')]]),
+ quotations:()=>mHead('Quotations · RFQ-0317','Gypsum board, 12.5 mm · 300 sheets · compared on landed cost','Approve recommended')+
+  `<div class="mq">${[['Gyproc Distributors','₹468','₹1,65,672','3 days','30 days',1],['Saint Build Supply','₹455','₹1,69,815','6 days','Advance',0],['Shiv Interiors','₹481','₹1,72,404','4 days','15 days',0]].map(([v,r,l,d,t,rec])=>`<div class="lmock-c ${rec?'rec':''}">${rec?'<span class="mrec">AI recommended</span>':''}<b class="mb">${v}</b><div class="mq-p">${l}<span>landed cost incl. GST and freight</span></div><div class="mrow"><span class="mmut">Rate / sheet</span><span>${r}</span></div><div class="mrow"><span class="mmut">Delivery</span><span>${d}</span></div><div class="mrow"><span class="mmut">Payment</span><span>${t}</span></div></div>`).join('')}</div><div class="mnote">${ic('info')}<span>Lowest rate is not lowest landed cost: Saint Build adds ₹14 / sheet freight. Recommended pick saves ₹6,732 against the highest quote. A person approves every purchase.</span></div>`,
+ orders:()=>mHead('Purchase Orders','Every order from approval to receipt','New PO')+
+  mTbl(['PO','Vendor','Material','>Value','Expected','Status'],[['PO-0014','Gyproc Distributors','Gypsum board','₹1.66 L','18 Dec',mPill('Pending approval','wn2')],['PO-0013','Shree Electricals','Switch plates','₹83,780','19 Dec',mPill('Sent','ac2')],['PO-0012','Shree Electricals','Modular switches','₹2.1 L','Today',mPill('Dispatched','ac2')],['PO-0011','Patel Cables','FR cable','₹1.4 L','16 Dec',mPill('In transit','ac2')],['PO-0009','Om Sai Cement Depot','OPC 53 cement','₹48,960','14 Dec',mPill('Delayed','wn2')]])+
+  `<div class="lmock-c"><small>PO-0012 progress</small><div class="mflow">${['Draft','Approved','Sent','Confirmed','Dispatched','Delivered','Received'].map((s,i)=>`<span class="${i<5?'d':''} ${i===4?'c':''}"><i></i>${s}</span>`).join('')}</div></div>`,
+ deliveries:()=>mHead('Deliveries','Vendor says delivered; the site team confirms receipt','')+
+  mKpi([['On the way','6'],['Due today','2'],['Late','1',1],['On-time, 30 days','91%']])+
+  mTbl(['PO','Vendor','Site','Expected','Vendor status','Site receipt'],[['PO-0012','Shree Electricals','BKC office','Today, 11 AM',mPill('Dispatched','ac2'),'<span class="mmut">Awaiting</span>'],['PO-0011','Patel Cables','Andheri hotel','16 Dec',mPill('In transit','ac2'),'<span class="mmut">Awaiting</span>'],['PO-0009','Om Sai Cement Depot','Andheri hotel','14 Dec',mPill('1 day late','wn2'),'<span class="mmut">Awaiting</span>'],['PO-0007','Mahalaxmi Plywood','Phoenix retail','12 Dec',mPill('Delivered','ok2'),mPill('80 of 80 received','ok2')],['PO-0005','Gyproc Distributors','BKC office','10 Dec',mPill('Delivered','ok2'),mPill('290 of 300, short','wn2')]]),
+ agents:()=>mHead('AI Agents','Four agents do the calling and chasing. People approve.','')+
+  `<div class="lmock-a">${[['send','RFQ Agent','142 calls · 96% success','Running',''],['file','Quotation Agent','47 comparisons','Idle',''],['phone','Follow-up Agent','5 orders in queue','Running',''],['truck','Delivery Agent','6 deliveries tracked','1 late','w']].map(([n,t,d,st,c])=>`<div><div class="ah">${ic(n)}${t}</div><p>${d}</p><em class="${c}">${st}</em></div>`).join('')}</div>`+
+  `<div class="lmock-c"><div class="mrow0"><small>Vendor follow-up queue</small><i class="mbtn">Follow up on 3 due</i></div>${[['Confirm order','PO-0013 · Shree Electricals','Sent → Vendor confirmed','ok2','2 min ago'],['Get ETA','PO-0009 · Om Sai Cement','Delay 1 day, escalated','wn2','8 min ago'],['Check dispatch','PO-0014 · Gyproc','Not yet','','—'],['Chase quote','RFQ-0316 · Patel Cables','Busy, retry at 4 PM','wn2','25 min ago']].map(([a,b,r,c,t])=>`<div class="mrow"><span><em class="ac2">${a}</em> <b class="mb">${b}</b></span><span class="mrr"><span class="mmut">${t}</span>${c?`<em class="${c}">${r}</em>`:`<span class="mmut">${r}</span>`}</span></div>`).join('')}</div>`,
+ conversations:()=>mHead('Conversations','Every call and WhatsApp thread, transcribed and searchable','')+
+  `<div class="mconv"><div class="mlist">${[['Shree Electricals','Quote: ₹142 / piece, 4 days','2m',1],['Priya (Purchase)','Approved PO-0013','14m',0],['Om Sai Cement','Delay: truck tomorrow 9 AM','32m',0],['Site · BKC office','Received 290 of 300 sheets','1h',0]].map(([n,m,t,on])=>`<div class="${on?'on':''}"><b>${n}</b><span>${m}</span><i>${t}</i></div>`).join('')}</div><div class="mthread"><div class="mbub v">Namaste, BuildFlow se bol rahe hain, SYZYGY Architects ki taraf se. 500 modular switch plates ka rate chahiye.</div><div class="mbub a">Ji, 6A plate ₹142 per piece. GST alag, delivery 4 din.</div><div class="mbub v">Thank you. Quote recorded. A confirmation will follow on WhatsApp.</div><div class="mwa">${ic('wa')}<span><b>WhatsApp to Priya:</b> 3 quotes in for RFQ-0318. Recommended: Shree Electricals at ₹142. <u>Approve</u> · <u>Compare</u></span></div></div></div>`,
+ intelligence:()=>mHead('Procurement Intelligence','Prices, delays and savings across every project','')+
+  mKpi([['Spend, 90 days','₹38.6 L'],['Saved vs highest','₹4.2 L',1],['Avg quote turnaround','5.4 h'],['Vendor response','89%']])+
+  `<div class="lmock-g"><div class="lmock-c"><small>Price vs list by category (100 = list)</small><div class="mhb">${[['Electrical',94],['Plywood',97],['Gypsum',99],['Cement',103],['Cables',96]].map(([c,v])=>`<div><span>${c}</span>${mBar((v-80)/30*100,v>100?'#c2410c':'#0b1220')}<b>${v}</b></div>`).join('')}</div></div><div class="lmock-c"><small>AI insights</small>${['Cement rates are 3% above list. Ask two more vendors.','Bundle plywood across 2 projects for a volume discount.','Patel Cables answers only half of calls. Add an alternate.'].map(t=>`<div class="mins">${ic('spark')}<span>${t}</span></div>`).join('')}</div></div>`,
+ reports:()=>mHead('Reports','Ready-made reports with recommendations','Print / PDF')+
+  `<div class="mchips">${['Summary','Actions','Workflow','Vendors','Savings','Deliveries','Projects'].map((c,i)=>`<i class="${i?'':'on'}">${c}</i>`).join('')}</div>`+
+  mKpi([['Ordered spend','₹38.6 L'],['Saved','₹4.2 L',1],['Requirement to PO','2.1 days'],['On-time delivery','91%']])+
+  `<div class="lmock-c"><small>Top actions this week</small>${[['Critical','Chase late delivery PO-0009','₹25,000 delay cost','bad2'],['High','Decide on gypsum board (RFQ-0317)','₹6,732 saving','wn2'],['High','Resolve 10-sheet shortfall on PO-0005','₹4,680','wn2'],['Medium','Bundle plywood across 2 projects','₹9,600 est.','ac2']].map(([p,t,v,c])=>`<div class="mrow"><span><em class="${c}">${p}</em> <b class="mb">${t}</b></span><span class="mmut">${v}</span></div>`).join('')}</div>`,
+ integrations:()=>mHead('Settings','Channels, approvals and team. Integrations shown are simulated.','')+
+  `<div class="mcards3">${[['phone','Voice calling','Vendor calls in Hindi and English',1],['wa','WhatsApp Business','Approvals and alerts for buyers',1],['file','Tally / ERP export','Push approved POs to accounts',0]].map(([n,t,d,on])=>`<div class="lmock-c mset"><div class="mrow0"><span class="mic">${ic(n)}</span><span class="mtog ${on?'on':''}"><i></i></span></div><b class="mb">${t}</b><span class="mmut">${d}</span></div>`).join('')}</div>`+
+  `<div class="lmock-c"><small>Approval rules</small>${[['Orders up to ₹50,000','Purchase manager'],['₹50,000 to ₹5 L','Project head'],['Above ₹5 L','Director and project head']].map(([a,b])=>`<div class="mrow"><span>${a}</span><span class="mmut">${b}</span></div>`).join('')}</div>`
+};
+
 /* ============ Marketing site, login and session ============ */
 Object.assign(ICON,{shield:'M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z',zap:'M13 2 4 14h7l-1 8 9-12h-7z',lang:'M4 5h8M8 3v2M5.5 5c.5 3.5 3 6 6.5 7.5M10.5 5c-.5 3.5-3 6-6.5 7.5M13 21l4-10 4 10M14.5 17h5',layers:'M12 3 2 8l10 5 10-5zM2 13l10 5 10-5M2 18l10 5 10-5',hard:'M2 18h20M4 18v-3a8 8 0 0 1 16 0v3M10 7V4h4v3',build:'M3 21h18M5 21V7l7-4 7 4v14M9 21v-5h6v5M9 9h1M14 9h1M9 13h1M14 13h1',ruler:'M3 17 17 3l4 4L7 21zM7 13l2 2M10 10l2 2M13 7l2 2',inr:'M7 4h11M7 9h11M7 4c6 0 6 10 0 10h-1l8 7',lock:'M6 11h12v10H6zM8 11V7a4 4 0 0 1 8 0v4',mail:'M3 5h18v14H3zM3 6l9 7 9-7',target:'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 16a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM12 12h.01'});
 const LOGO='<svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V9l8-5 8 5v11M9 20v-6h6v6"/></svg>';
@@ -2099,13 +2278,19 @@ const Site={
   if(mode==='login'){this.loginLoop();setTimeout(()=>{const e=$('#lgEmail');if(e)e.focus();},60);}
   else{this.observe();this.heroLoop();this.callLoop();this.roi();this.onScroll();}
  },
- enter(page){this.show('app');nav(PAGES[page]?page:'overview');},
- onScroll(){const n=$('#lnav');if(n)n.classList.toggle('solid',window.scrollY>30);},
+ enter(page){if(page==='overview'&&this.next&&PAGES[this.next])page=this.next;this.next=null;this.show('app');nav(PAGES[page]?page:'overview');},
+ onScroll(){if(this._raf)return;this._raf=requestAnimationFrame(()=>{this._raf=0;const n=$('#lnav');if(!n)return;n.classList.toggle('solid',window.scrollY>30);
+  if(this._lock&&Date.now()<this._lock)return;const off=n.offsetHeight+40;let cur='';
+  ['how','segments','platform','pricing','value'].forEach(id=>{const el=document.getElementById(id);if(el&&el.getBoundingClientRect().top<=off)cur=id;});
+  const v=document.getElementById('value');if(cur==='value'&&v&&v.getBoundingClientRect().bottom<off)cur='';
+  this.spy(cur);});},
+ spy(id){document.querySelectorAll('.llinks a').forEach(a=>{const on=a.dataset.id===id;a.classList.toggle('on',on);if(on)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current');if(on){const r=a.parentElement;if(r.scrollWidth>r.clientWidth&&(a.offsetLeft<r.scrollLeft||a.offsetLeft+a.offsetWidth>r.scrollLeft+r.clientWidth))r.scrollLeft=a.offsetLeft-20;}});},
+ revealIn(root){root.querySelectorAll('.rv,.flow,.lmock,[data-count]').forEach(e=>{if(!e.classList.contains('in')){e.classList.add('in');if(e.dataset.count!=null)this.count(e);this.io&&this.io.unobserve(e);}});},
  observe(){
   const els=document.querySelectorAll('#site .rv, #site .flow, #site .lmock, #site [data-count]');
   const reveal=e=>{e.classList.add('in');if(e.dataset.count!=null)this.count(e);};
   if(!('IntersectionObserver' in window)){els.forEach(reveal);return;}
-  this.io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){reveal(en.target);this.io&&this.io.unobserve(en.target);}}),{threshold:.18});
+  this.io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting||en.boundingClientRect.bottom<0){reveal(en.target);this.io&&this.io.unobserve(en.target);}}),{threshold:0,rootMargin:'0px 0px -8% 0px'});
   els.forEach(e=>this.io.observe(e));
  },
  count(el){
@@ -2160,7 +2345,7 @@ const Site={
  },
  landingHTML(){
   const s=this.session();
-  const nav=[['problem','Problem'],['how','How it works'],['agents','AI agents'],['platform','Platform'],['value','Value']];
+  const nav=[['how','Product'],['segments','Solutions'],['platform','Platform'],['pricing','Pricing'],['value','Value']];
   const tick=[['phone','RFQ-2027-031 · Agent calling 5 vendors for 500 modular switches'],['file','Quote in · Prime Electricals · ₹115/pc · 2 days'],['check','Approved on WhatsApp · Mumbai Electrical Traders'],['truck','PO-2027-0012 · Dispatched · ETA 11:00 AM'],['alert','Delay caught · Cement dispatch slipped 2 days · Buyer alerted'],['box','Site receipt · 480 of 500 bags · Shortfall flagged'],['spark','Recommendation · Gypsum boards · Saves ₹18,400 vs highest quote']];
   const tickH=tick.map(([n,t])=>`<span>${ic(n)}${esc(t)}</span>`).join('');
   const steps=[['chat','Send a requirement','WhatsApp a BOQ photo, voice note, PDF or Excel. The AI turns it into line items.'],['phone','Agent calls vendors','Parallel calls in Hindi and English. Every number is read back before hanging up.'],['inr','Compare landed cost','Price, discount, GST, freight and lead time, calculated in code, not guessed.'],['check','Approve on WhatsApp','One tap from the purchase team. Nothing is ordered without a human.'],['cart','PO and follow-ups','Order confirmation, dispatch checks and ETAs collected on schedule.'],['box','Site confirms receipt','Counted at site. Shortfalls and damage are flagged the same hour.']];
@@ -2217,11 +2402,16 @@ const Site={
  <div class="lag">${agents.map(([n,t,p,l],i)=>`<div class="agc2 rv" style="--rd:${i*.1}s"><div class="agi">${ic(n)}</div><h3>${t}</h3><p>${p}</p><ul>${l.map(x=>`<li>${ic('check')}<span>${x}</span></li>`).join('')}</ul><span class="ast">Running in the demo</span></div>`).join('')}</div>
 </div></section>
 
-<section class="ls" id="platform"><div class="lw">
+<section class="ls" id="segments"><div class="lw">
+ <div class="rv"><div class="lkick">Solutions</div><h2 class="lh2">Built for the people who keep sites supplied.</h2></div>
+ <div class="seg">${[['hard','Turnkey and fit-out contractors','Office, retail and hospitality fit-outs where dozens of items land in weeks and one late delivery stalls a whole floor.'],['build','Real estate developers','Multi-site procurement teams who need every PO, approval and delivery in one place with a clean audit trail.'],['ruler','Architects and PMCs','Design firms running execution who want material on time without becoming a purchase department.']].map(([n,t,p],i)=>`<div class="rv" style="--rd:${i*.1}s"><div class="sgi">${ic(n)}</div><h3>${t}</h3><p>${p}</p></div>`).join('')}</div>
+ <div class="trust">${[['check','A person approves every order','The agent recommends. Your team decides, with one tap.'],['shield','Data stays in India','Hosted in Mumbai, built for the DPDP Act from day one.'],['phone','Transparent with vendors','Every call opens by saying it is an AI assistant and is recorded.'],['file','Every number is traceable','Each rupee links to the recording it came from.']].map(([n,t,p],i)=>`<div class="rv" style="--rd:${i*.08}s">${ic(n)}<b>${t}</b><span>${p}</span></div>`).join('')}</div>
+</div></section>
+
+<section class="ls white" id="platform"><div class="lw">
  <div class="rv"><div class="lkick">The platform</div><h2 class="lh2">One operating system, from requirement to receipt.</h2><p class="lsub">Owners and project heads get a live view of every project: what's been quoted, approved, dispatched and received, and where money and time are leaking.</p></div>
- <div class="lmock"><div class="lmock-bar"><i></i><i></i><i></i></div><div class="lmock-in"><div class="lmock-sd">${[['home','Overview',1],['bot','AI Agents'],['clip','Requirements'],['send','RFQs'],['store','Vendors'],['file','Quotations'],['cart','Purchase orders'],['truck','Deliveries'],['chart','Intelligence']].map(([n,l,on])=>`<span class="${on?'on':''}">${ic(n)}${l}</span>`).join('')}</div>
-  <div class="lmock-mn"><div class="lmock-k"><div><small>Active RFQs</small><b>12</b></div><div><small>Quotes received</small><b>47</b></div><div class="hot"><small>Pending approvals</small><b>3</b></div><div><small>Savings vs highest</small><b>₹4.2 L</b></div></div>
-   <div class="lmock-g"><div class="lmock-c"><small>Procurement activity · last 12 days</small><div class="bars2">${bars}</div></div><div class="lmock-c"><small>Live deliveries</small>${[['PO-0012 · Switches','Dispatched','ac2'],['PO-0009 · Cement','Delayed','wn2'],['PO-0007 · Plywood','Delivered','ok2'],['PO-0011 · Cable','In transit','ac2'],['PO-0005 · Gypsum','Delivered','ok2']].map(([a,b,c])=>`<div class="mrow"><span>${a}</span><em class="${c}">${b}</em></div>`).join('')}</div></div></div></div></div>
+ <div class="lmock" id="lmock"><div class="lmock-bar"><i></i><i></i><i></i><span class="lmock-url">app.buildflow.ai/<b id="lmockUrl">overview</b></span><button class="lmock-open" data-act="openPage" data-id="overview" id="lmockOpen">Open in live demo ${ic('right')}</button></div><div class="lmock-tabs" role="tablist" aria-label="Preview a page">${MOCK_NAV.map(([k,n,l])=>`<button role="tab" class="${k==='overview'?'on':''}" data-act="mockPage" data-id="${k}" aria-selected="${k==='overview'}">${l}</button>`).join('')}</div><div class="lmock-in"><div class="lmock-sd" role="tablist" aria-label="Preview a page">${MOCK_NAV.map(([k,n,l])=>`<button role="tab" class="${k==='overview'?'on':''}" data-act="mockPage" data-id="${k}" aria-selected="${k==='overview'}" title="Preview ${l}">${ic(n)}<span>${l}</span></button>`).join('')}</div><div class="lmock-mn" id="lmockMn" role="tabpanel" aria-live="polite">${MOCK.overview()}</div></div></div>
+ <p class="lmock-hint">${ic('info')}<span>Select any menu item above to preview that page. Sample data, for illustration.</span></p>
  <div class="mods">${mods.map(([n,t,d],i)=>`<div class="mod rv" style="--rd:${(i%5)*.06}s">${ic(n)}<b>${t}</b><span>${d}</span></div>`).join('')}</div>
  <div class="lcenter"><button class="lb dark big" data-act="enterApp">Explore the full product ${ic('right')}</button></div>
 </div></section>
@@ -2229,6 +2419,16 @@ const Site={
 <section class="ls dark" id="channels"><div class="lw">
  <div class="rv"><div class="lkick">Zero change management</div><h2 class="lh2">Nobody has to learn new software.</h2><p class="lsub">No app, login or dashboard for vendors or site teams. BuildFlow meets each person where they already work.</p></div>
  <div class="chn">${[['phone','Vendors get a phone call','Like they always have. Short, polite, in their language, at sensible hours.','No app · No portal'],['wa','Purchase teams get WhatsApp','Comparison cards, approvals and alerts arrive as messages with buttons.','One tap to approve'],['chart','Owners get the full picture','A live order book with spend, savings and delivery risk across every site.','Every number traceable']].map(([n,t,p,g],i)=>`<div class="rv" style="--rd:${i*.1}s"><div class="ci">${ic(n)}</div><h3>${t}</h3><p>${p}</p><span class="tag">${g}</span></div>`).join('')}</div>
+</div></section>
+
+<section class="ls" id="pricing"><div class="lw">
+ <div class="rv"><div class="lkick">Pricing</div><h2 class="lh2">Pay per active site. Nothing for vendors or site teams.</h2><p class="lsub">Every plan includes all four AI agents, vendor calling in Hindi and English, WhatsApp approvals and the full platform. A site counts only in the months it is buying material.</p></div>
+ <div class="lprice">${[
+  ['Pilot','For one purchase desk proving it out','₹9,999','per active site / month',['Up to 5 active sites','All four AI agents','WhatsApp approvals and alerts','Vendor list import, live in a week','Weekly review with our team'],'Start a pilot',0],
+  ['Growth','For firms running several desks','₹7,999','per active site / month, billed annually',['6 or more active sites','Everything in Pilot','Reports and scheduled summaries','Vendor scorecards and price benchmarks','Multi-level approval rules'],'Book a demo',1],
+  ['Enterprise','For developers with large portfolios','Custom','annual agreement',['20 or more active sites','Everything in Growth','ERP and accounting integration','Single sign-on and audit exports','Dedicated success manager'],'Talk to us',0]
+ ].map(([t,d,pr,u,f,c,hot],i)=>`<div class="pc rv ${hot?'hot':''}" style="--rd:${i*.08}s">${hot?'<span class="pc-tag">Most popular</span>':''}<h3>${t}</h3><p class="pc-d">${d}</p><div class="pc-p"><b>${pr}</b><span>${u}</span></div><ul>${f.map(x=>`<li>${ic('check')}<span>${x}</span></li>`).join('')}</ul><button class="lb ${hot?'acc':'dark'} big" data-act="scrollTo" data-id="pilot">${c}</button></div>`).join('')}</div>
+ <p class="pc-note">Proposed pricing for the pilot programme, in rupees, excluding GST. Final terms are agreed with each design partner.</p>
 </div></section>
 
 <section class="ls white" id="value"><div class="lw">
@@ -2246,12 +2446,6 @@ const Site={
    <div class="roi-k"><div><small>Delay cost avoided</small><b id="roDelay">—</b></div><div><small>Team hours freed</small><b id="roHours">—</b></div><div><small>Monthly fee</small><b id="roFee">—</b></div><div><small>Return on fee</small><b id="roMult">—</b></div></div>
   </div>
  </div>
-</div></section>
-
-<section class="ls" id="segments"><div class="lw">
- <div class="rv"><div class="lkick">Who it's for</div><h2 class="lh2">Built for the people who keep sites supplied.</h2></div>
- <div class="seg">${[['hard','Turnkey and fit-out contractors','Office, retail and hospitality fit-outs where dozens of items land in weeks and one late delivery stalls a whole floor.'],['build','Real estate developers','Multi-site procurement teams who need every PO, approval and delivery in one place with a clean audit trail.'],['ruler','Architects and PMCs','Design firms running execution who want material on time without becoming a purchase department.']].map(([n,t,p],i)=>`<div class="rv" style="--rd:${i*.1}s"><div class="sgi">${ic(n)}</div><h3>${t}</h3><p>${p}</p></div>`).join('')}</div>
- <div class="trust">${[['check','A person approves every order','The agent recommends. Your team decides, with one tap.'],['shield','Data stays in India','Hosted in Mumbai, built for the DPDP Act from day one.'],['phone','Transparent with vendors','Every call opens by saying it is an AI assistant and is recorded.'],['file','Every number is traceable','Each rupee links to the recording it came from.']].map(([n,t,p],i)=>`<div class="rv" style="--rd:${i*.08}s">${ic(n)}<b>${t}</b><span>${p}</span></div>`).join('')}</div>
 </div></section>
 
 <section class="ls dark bp" id="pilot"><div class="lw lg2">
@@ -2297,10 +2491,23 @@ function siteLogin(email){
  setTimeout(()=>{S.org=org;Store.save(true);Site.setSession({email,org,ts:Date.now()});Site.enter('overview');toast(`Signed in to ${orgName()} (demo)`);},650);
 }
 Object.assign(A,{
+ mockPage(id){if(!MOCK[id])return;const mn=$('#lmockMn');if(!mn)return;
+  document.querySelectorAll('.lmock-sd button,.lmock-tabs button').forEach(b=>{const on=b.dataset.id===id;b.classList.toggle('on',on);b.setAttribute('aria-selected',on);if(on&&b.parentElement.classList.contains('lmock-tabs')){const r=b.parentElement;if(b.offsetLeft<r.scrollLeft||b.offsetLeft+b.offsetWidth>r.scrollLeft+r.clientWidth)r.scrollLeft=b.offsetLeft-8;}});
+  const l=(MOCK_NAV.find(x=>x[0]===id)||[])[2];$('#lmockUrl').textContent=id==='integrations'?'settings':id;const o=$('#lmockOpen');o.dataset.id=id;o.title='Open '+l+' in the live demo';
+  mn.classList.add('sw');setTimeout(()=>{mn.innerHTML=MOCK[id]();mn.scrollTop=0;mn.classList.remove('sw');},140);},
+ openPage(id){if(Site.session())Site.enter(PAGES[id]?id:'overview');else{Site.next=id;Site.show('login');}},
  goHome(){Site.show('landing');},
  goLogin(){Site.session()?Site.enter('overview'):Site.show('login');},
  enterApp(){Site.session()?Site.enter('overview'):Site.show('login');},
- scrollTo:id=>{const el=document.getElementById(id);if(el)el.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'start'});},
+ scrollTo:id=>{const el=document.getElementById(id);if(!el)return;
+  /* reveal everything up to and including the target so nothing is blank when we land or scroll back */
+  let n=document.querySelector('#site main').firstElementChild;while(n){Site.revealIn(n);if(n===el)break;n=n.nextElementSibling;}
+  const navH=($('#lnav')||{offsetHeight:70}).offsetHeight,y=el.getBoundingClientRect().top+window.scrollY-(id==='pilot'?0:Math.max(0,navH-70));
+  Site._lock=Date.now()+1400;Site.spy(['how','segments','platform','pricing','value'].includes(id)?id:'');
+  const want=()=>Math.max(0,el.getBoundingClientRect().top+window.scrollY-(id==='pilot'?0:Math.max(0,(($('#lnav')||{offsetHeight:70}).offsetHeight)-70)));
+  window.scrollTo({top:Math.max(0,y),behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+  /* content above can still settle (counters, fonts) while scrolling: nudge to the exact spot once scrolling stops */
+  clearTimeout(Site._fix);let last=-1;const settle=()=>{if(window.scrollY!==last){last=window.scrollY;Site._fix=setTimeout(settle,120);return;}const t=want();if(Math.abs(t-window.scrollY)>2)window.scrollTo({top:t,behavior:'smooth'});};Site._fix=setTimeout(settle,250);},
  demoLogin(){const e=$('#lgEmail'),p=$('#lgPass');if(e)e.value='priya@syzygy.example';if(p)p.value='demo1234';siteLogin('priya@syzygy.example');},
  forgotPw(){const er=$('#lgErr');if(er){er.style.color='#5b6678';er.textContent='In the demo there are no real accounts. Use "Explore with a demo account".';}},
  signOut(){Site.setSession(null);Site.show('landing');toast('Signed out');}
