@@ -458,6 +458,60 @@ footer{background:var(--ink);color:#bfc4bf;padding:70px 0 36px;font-size:14px;sc
 .faqg b{display:block;color:var(--iv);font-weight:600;margin-bottom:4px}
 .faqg p{font-size:13.5px;line-height:1.55}
 .fine{margin-top:36px;padding-top:22px;border-top:1px solid rgba(243,239,230,.1);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:12.5px;color:#8d938e}
+
+/* ---------- phones and small tablets ---------- */
+@media(max-width:899px),(max-height:619px){html{scroll-snap-type:none}.pg{min-height:0;scroll-snap-align:none}#cover{scroll-snap-align:none}}
+@media(max-width:899px){
+ .head{margin-bottom:24px}
+ .h2{font-size:clamp(30px,8.4vw,42px)}
+ .pb,.agw,.os,.tour{gap:36px}
+ .vs h3{font-size:20px}
+ .tsteps li span{max-height:60px;opacity:1}
+ .tsteps li:not(.on) span{display:none}
+ .cbox .tr{height:230px}
+ .wf{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .price,.thesis{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin:0 -20px;padding:14px 20px 8px;scrollbar-width:none}
+ .price::-webkit-scrollbar,.thesis::-webkit-scrollbar{display:none}
+ .price>.pc,.thesis>.th{flex:0 0 82%;scroll-snap-align:center}
+ .swipe{display:flex!important}
+ .js .price .rv,.js .thesis .rv{opacity:1;transform:none}
+}
+@media(max-width:640px){
+ #cover{height:auto;min-height:100svh}
+ #cover .txt{height:auto;min-height:100svh;padding:calc(var(--nav) + 28px) 20px 78px}
+ #cover .tag{font-size:10.5px;letter-spacing:.12em;margin-bottom:16px}
+ #cover h1{font-size:clamp(38px,11vw,52px);margin-bottom:16px}
+ #cover p{font-size:16px}
+ #cover .cta{margin-top:22px;gap:8px}
+ #cover .cta .btn{flex:1 1 auto;justify-content:center;padding:0 14px}
+ #cover .htrust{gap:8px 16px;margin-top:20px;font-size:12.5px}
+ .tick span{font-size:12.5px}
+ .stats{margin-top:18px}
+ .stat b{font-size:30px}
+ .fsteps{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 16px}
+ .fstep .fn{width:46px;height:46px}
+ .fstep h3{font-size:15px;margin-top:12px}
+ .fstep p{font-size:13.5px}
+ .ag{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .agc{padding:14px}
+ .agc .t{font-size:17px;flex-direction:column;align-items:flex-start;gap:6px}
+ .agc p{font-size:12.5px}
+ .cbar{padding:12px 14px}.cbar small{font-size:11px}
+ .fields{padding:12px 14px}
+ .app{padding:6px;border-radius:12px}
+ .app-bar{display:none}
+ .wfc{padding:12px}
+ .wfc .t{font-size:13.5px;flex-direction:column;align-items:flex-start;gap:6px}
+ .wfc p{font-size:12.5px}
+ .layer{padding:14px}
+ .road{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:16px}
+ .nf .two{grid-template-columns:minmax(0,1fr)}
+ .nf input,.nf select{height:48px;font-size:16px}
+ footer{padding:54px 0 30px}
+}
+.swipe{display:none;align-items:center;gap:8px;font-size:12.5px;color:var(--stone);margin-top:8px}
+.deep .swipe{color:#a7afa9}
+.swipe .i{width:15px;height:15px}
 </style>
 </head>
 <body>
@@ -594,12 +648,14 @@ footer{background:var(--ink);color:#bfc4bf;padding:70px 0 36px;font-size:14px;sc
 <section class="pg" id="pricing"><div class="w">
  <div class="head rv"><span class="lab">Pricing</span><h2 class="h2">Pay per active site. <em>Nothing for vendors or site teams.</em></h2><p class="sub">Every plan includes all four agents, vendor calling in Hindi and English, WhatsApp approvals and the full platform. One avoided day of delay pays for a month.</p></div>
  <div class="price" id="price"></div>
+ <p class="swipe"><svg class="i"><use href="#x-right"/></svg>Swipe to compare plans</p>
  <p class="pnote">Proposed pilot pricing in rupees, excluding GST. A site counts only in the months it is buying material. Final terms are agreed with each design partner.</p>
 </div></section>
 
 <section class="pg deep" id="investors"><div class="w">
  <div class="head rv"><span class="lab">Investors</span><h2 class="h2">The phone call is the last unautomated step <em>in construction.</em></h2><p class="sub">Procurement software assumes vendors log in. In India they don't: they answer the phone and reply on WhatsApp. Prastav meets them there and turns every conversation into data.</p></div>
  <div class="thesis" id="thesis"></div>
+ <p class="swipe"><svg class="i"><use href="#x-right"/></svg>Swipe for more</p>
  <div class="ivg">
   <div class="ivc rv"><h3>Why Prastav wins</h3><div class="moat" id="moat"></div></div>
   <div class="ivc rv" style="--rd:.08s"><h3>Where we are</h3><div class="road" id="road"></div><div class="unit"><span>₹9,999 per site × 5 sites × 12 months, one pilot account</span><b>≈ ₹6.0 lakh a year</b></div></div>
@@ -661,10 +717,10 @@ const CHATS=[['Andheri E 4th Flr - Site','Prakash: Ma\'am ply nahi aaya abhi tak
 $('#iplist').innerHTML=CHATS.map((r,i)=>`<div class="ip-ch"><span class="av" style="background:hsl(${(i*53+120)%360} 22% 52%)">${esc(r[0].split(/\s+/).filter(w=>/^[A-Za-z0-9]/.test(w)).slice(0,2).map(w=>w[0]).join(''))}</span><div class="bd"><div class="l1"><span class="nm">${esc(r[0])}</span><span class="t">${r[2]}</span></div><div class="l2"><span class="pv">${esc(r[1])}</span><span class="b">${r[3]}</span></div></div></div>`).join('');
 const fitPhone=()=>{const d=$('#ipdev');if(!d)return;const big=innerWidth>=900&&innerHeight>=620;const h=big?Math.min(innerHeight-150,700):Math.min(innerHeight*.66,580);const w=big?d.parentElement.clientWidth:innerWidth-60;d.style.setProperty('--s',Math.max(.42,Math.min(h/844,w/390,.95)).toFixed(3));};
 addEventListener('resize',fitPhone);fitPhone();
-const Phone={on:false,t:[],start(){if(this.on)return;this.on=true;const rows=$$('#iplist .ip-ch');rows.forEach(r=>r.classList.remove('on'));rows.forEach((r,i)=>this.t.push(setTimeout(()=>r.classList.add('on'),300+i*260)));
+const Phone={on:false,t:[],start(){if(this.on)return;this.on=true;const rows=$$('#iplist .ip-ch');const first=!this.done;this.done=true;if(!first){rows.forEach(r=>r.classList.add('on'));}if(first)rows.forEach((r,i)=>this.t.push(setTimeout(()=>r.classList.add('on'),300+i*260)));
  this.t.push(setTimeout(()=>{$('#unread').classList.remove('hit');void $('#unread').offsetWidth;$('#unread').classList.add('hit');},300+rows.length*260));
  let u=968;this.t.push(setTimeout(()=>{this.iv=setInterval(()=>{const r=rows[Math.floor(Math.random()*6)],b=r.querySelector('.b');b.textContent=+b.textContent+1;u++;$('#unread').textContent='Unread '+u;r.classList.add('ping');setTimeout(()=>r.classList.remove('ping'),700);},1500);},300+rows.length*260+800));},
- stop(){this.on=false;this.t.forEach(clearTimeout);this.t=[];clearInterval(this.iv);}};
+ stop(){this.on=false;this.t.forEach(clearTimeout);this.t=[];clearInterval(this.iv);$$('#iplist .ip-ch').forEach(r=>r.classList.add('on'));}};
 $('#today').innerHTML=['Call 6-7 vendors for every item','Re-type quotes from voice notes and PDFs','Chase every PO by phone, every day'].map(t=>`<li>${I('x-x')}<span>${t}</span></li>`).join('');
 $('#withp').innerHTML=['Agents call every vendor in parallel','Quotes arrive as landed cost','Alerted before the site has to wait'].map(t=>`<li>${I('x-check')}<span>${t}</span></li>`).join('');
 
