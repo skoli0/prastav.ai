@@ -81,8 +81,9 @@ img{display:block;max-width:100%}
 #cover .tag{display:inline-flex;align-items:center;gap:10px;font:500 11.5px var(--sans);letter-spacing:.16em;text-transform:uppercase;opacity:.82;margin-bottom:2.4vh}
 #cover .tag i{width:7px;height:7px;border-radius:50%;background:#9fd3a8;animation:pulse 2s infinite}
 @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(159,211,168,.6)}70%{box-shadow:0 0 0 8px rgba(159,211,168,0)}100%{box-shadow:0 0 0 0 rgba(159,211,168,0)}}
-#cover h1{font:400 clamp(44px,min(6.2vw,10vh),96px)/.98 var(--serif);letter-spacing:-.02em;margin:0 0 2.6vh;text-shadow:0 2px 30px rgba(20,26,23,.45);text-wrap:balance}
+#cover h1{font:400 clamp(36px,min(4.5vw,7.4vh),70px)/1.02 var(--serif);max-width:820px;letter-spacing:-.02em;margin:0 0 2.6vh;text-shadow:0 2px 30px rgba(20,26,23,.45);text-wrap:balance}
 #cover h1 em{font-style:italic;color:rgba(243,239,230,.74)}
+#cover h1 .h1s{display:block;margin-top:.35em;font:italic 400 .5em/1.1 var(--serif);letter-spacing:0;color:rgba(243,239,230,.62)}
 #cover p{font-size:17.5px;line-height:1.55;max-width:520px;color:rgba(243,239,230,.88)}
 #cover p b{color:var(--iv);font-weight:600}
 #cover .cta{display:flex;gap:10px;margin-top:3.2vh;flex-wrap:wrap}
@@ -509,7 +510,8 @@ footer{background:var(--ink);color:#bfc4bf;padding:70px 0 36px;font-size:14px;sc
  #cover{height:auto;min-height:100svh}
  #cover .txt{height:auto;min-height:100svh;padding:calc(var(--nav) + 28px) 20px 78px}
  #cover .tag{font-size:10.5px;letter-spacing:.12em;margin-bottom:16px}
- #cover h1{font-size:clamp(38px,11vw,52px);margin-bottom:16px}
+ #cover h1{font-size:clamp(32px,9vw,40px);margin-bottom:16px}
+ #cover h1 .h1s{font-size:.62em}
  #cover p{font-size:16px}
  #cover .cta{margin-top:22px;gap:8px}
  #cover .cta .btn{flex:1 1 auto;justify-content:center;padding:0 14px}
@@ -559,7 +561,7 @@ footer{background:var(--ink);color:#bfc4bf;padding:70px 0 36px;font-size:14px;sc
  <div class="film"></div>
  <div class="txt">
   <div class="tag"><i></i>AI agents for construction - Hindi + English</div>
-  <h1>The operating system and agentic layer <em>for construction, starting with procurement.</em></h1>
+  <h1>The operating system and agentic layer <em>for construction,</em><span class="h1s">starting with procurement.</span></h1>
   <p><b>Prastav is the company brain for construction.</b> Its AI agents call your vendors, compare quotes on landed cost and chase every order to site, and every call teaches it how your firm really works. Your team just approves, on WhatsApp.</p>
   <div class="cta"><a class="btn solid" href="#pilot">Book a pilot <svg class="i"><use href="#x-right"/></svg></a><a class="btn ol" href="#mission">Our mission</a><a class="btn ol" href="#agents"><svg class="i"><use href="#x-play"/></svg>Watch a vendor call</a></div>
   <div class="htrust"><span><svg class="i"><use href="#pi-intelligence"/></svg>Company brain</span><span><svg class="i"><use href="#pi-project"/></svg>Digital twin of your workflows</span><span><svg class="i"><use href="#pi-transcript"/></svg>Know-how that stays</span><span><svg class="i"><use href="#pi-human-approval"/></svg>A person approves every order</span></div>
