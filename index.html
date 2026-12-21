@@ -118,9 +118,14 @@ body::after{content:'';position:fixed;inset:0;z-index:100;pointer-events:none;ba
 /* the menu bar carries the same grain and light */
 .nav::before{content:'';position:absolute;inset:0;pointer-events:none;background-image:var(--grain);background-size:360px;mix-blend-mode:overlay;opacity:0;transition:opacity .3s}
 .nav .w{position:relative;z-index:1}
-.nav.sol{background:radial-gradient(ellipse 50% 140% at 46% -40%,rgba(255,255,255,.55),transparent 70%),linear-gradient(180deg,rgba(243,239,230,.95),rgba(232,226,213,.95))}
-.nav.ondk{background:radial-gradient(ellipse 50% 140% at 46% -40%,rgba(243,239,230,.16),transparent 70%),linear-gradient(180deg,rgba(50,60,55,.92),rgba(30,38,34,.94))}
-.nav.sol::before{opacity:.5}.nav.ondk::before{opacity:.6}
+.nav.sol{background:none;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none}
+.nav.ondk{background:none;box-shadow:none}
+/* a blurred backing that fades out below the menu: no hard strip, and text scrolling underneath stays hidden */
+.nav::after{content:'';position:absolute;left:0;right:0;top:0;height:calc(100% + 30px);z-index:0;pointer-events:none;opacity:0;transition:opacity .3s;-webkit-mask-image:linear-gradient(180deg,#000 62%,transparent);mask-image:linear-gradient(180deg,#000 62%,transparent)}
+.nav.sol::after{opacity:1;background:rgba(243,239,230,.95)}
+.nav.ondk::after{opacity:1;background:rgba(62,74,68,.96)}
+.nav.ondk.ondeep::after{background:rgba(36,44,40,.96)}
+.nav.sol::before,.nav.ondk::before{opacity:0}
 /* over the hero image: a dark band behind the menu so links stay readable */
 .nav:not(.sol):not(.ondk){background:linear-gradient(180deg,rgba(20,26,23,.42) 0%,rgba(20,26,23,.2) 60%,rgba(20,26,23,0) 100%)}
 .nav:not(.sol):not(.ondk) .links a{opacity:.96;font-weight:500;text-shadow:0 1px 12px rgba(20,26,23,.95),0 0 3px rgba(20,26,23,.85)}
@@ -765,11 +770,15 @@ const wait=ms=>new Promise(r=>setTimeout(r,ms));
 /* nav */
 const nav=$('#nav'),sheet=$('#sheet'),mb=$('#mb'),IDS=['product','agents','platform','vision','pricing','investors'],DARK=['agents','vision','investors','pilot'];
 const onScroll=()=>{let cur='',cv='';['mission','problem',...IDS,'pilot'].forEach(id=>{const e=document.getElementById(id);if(e&&e.getBoundingClientRect().top<=70)cv=id;});cur=IDS.includes(cv)?cv:'';
- const past=scrollY>innerHeight*.8||sheet.classList.contains('open');nav.classList.toggle('sol',past&&!DARK.includes(cv));nav.classList.toggle('ondk',past&&DARK.includes(cv)&&!sheet.classList.contains('open'));
+ const past=scrollY>innerHeight*.8||sheet.classList.contains('open');nav.classList.toggle('sol',past&&!DARK.includes(cv));nav.classList.toggle('ondk',past&&DARK.includes(cv)&&!sheet.classList.contains('open'));nav.classList.toggle('ondeep',!!(document.getElementById(cv)||{classList:{contains:()=>0}}).classList.contains('deep'));
  $$('.links a').forEach(a=>a.classList.toggle('on',a.dataset.id===cur));};
 addEventListener('scroll',onScroll,{passive:true});onScroll();
 mb.onclick=()=>{const o=sheet.classList.toggle('open');mb.setAttribute('aria-expanded',o);onScroll();};
 sheet.onclick=e=>{if(e.target.closest('a')){sheet.classList.remove('open');mb.setAttribute('aria-expanded','false');setTimeout(onScroll,50);}};
+const closeSheet=()=>{if(!sheet.classList.contains('open'))return;sheet.classList.remove('open');mb.setAttribute('aria-expanded','false');onScroll();};
+document.addEventListener('pointerdown',e=>{if(sheet.classList.contains('open')&&!sheet.contains(e.target)&&!mb.contains(e.target))closeSheet();});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeSheet();});
+addEventListener('resize',()=>{if(innerWidth>1000)closeSheet();});
 
 /* hero */
 const BRAIN=[['call','RFQ Agent calling 5 vendors for 500 modular switches'],['intelligence','Learned: Om Sai Cement runs 2 days late in monsoon - buffer added'],['quote','Remembered: fair rate for OPC 53 near Andheri is ₹372-385 a bag'],['human-approval','Asked the purchase head once: plywood grade for wet areas - saved'],['recommend','Reused: last quarter\'s switch vendor saved ₹2,320 - suggested again'],['transcript','Captured: site prefers morning deliveries before 10 AM']];
