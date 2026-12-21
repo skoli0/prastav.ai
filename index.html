@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Prastav - The operating system and agentic layer for construction</title>
 <meta name="description" content="Prastav's AI agents call your vendors, compare every quote on landed cost, chase each purchase order and confirm delivery before your site waits. Your team approves on WhatsApp.">
-<meta name="claude:search" content="Prastav website: AI agents for construction procurement. Temple-green and ivory brand, dithered temple painting hero, one full-screen page per section: problem, product, agents with a live vendor call, an auto-playing platform tour, vision, pricing, investors and pilot sign-up.">
+<meta name="claude:search" content="Prastav website: AI agents for construction procurement. Temple-green and ivory brand with a film-grain texture and soft light from the top, dithered temple painting hero, one full-screen page per section: problem, product, agents with a live vendor call, an auto-playing platform tour, vision, pricing, investors and pilot sign-up.">
 <meta name="theme-color" content="#3E4A44">
 <meta property="og:title" content="Prastav - The operating system and agentic layer for construction">
 <meta property="og:description" content="AI agents that call vendors, compare quotes, chase orders and confirm delivery. Your team approves on WhatsApp.">
@@ -109,6 +109,19 @@ img{display:block;max-width:100%}
 .js .rv{opacity:0;transform:translateY(18px);transition:opacity .7s cubic-bezier(.2,.7,.2,1) var(--rd,0s),transform .7s cubic-bezier(.2,.7,.2,1) var(--rd,0s)}
 .js .rv.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}}
+
+/* film grain over the whole site; a soft light from the top that fades darker on the green sections and the cover */
+:root{--grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 0 0 0 1.6 -.3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+body::after{content:'';position:fixed;inset:0;z-index:100;pointer-events:none;background-image:var(--grain);background-size:360px;mix-blend-mode:overlay;opacity:.42}
+.dk{background:radial-gradient(ellipse 70% 42% at 46% -6%,rgba(243,239,230,.17),transparent 70%),radial-gradient(ellipse 50% 28% at 82% 4%,rgba(243,239,230,.07),transparent 70%),linear-gradient(180deg,transparent 32%,rgba(10,14,12,.34) 100%),var(--g)}
+.deep{background:radial-gradient(ellipse 70% 42% at 46% -6%,rgba(243,239,230,.13),transparent 70%),radial-gradient(ellipse 50% 28% at 82% 4%,rgba(243,239,230,.05),transparent 70%),linear-gradient(180deg,transparent 32%,rgba(6,9,8,.4) 100%),var(--g3)}
+#cover::after{content:'';position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(ellipse 62% 36% at 50% -6%,rgba(243,239,230,.14),transparent 70%)}
+/* the menu bar carries the same grain and light */
+.nav::before{content:'';position:absolute;inset:0;pointer-events:none;background-image:var(--grain);background-size:360px;mix-blend-mode:overlay;opacity:0;transition:opacity .3s}
+.nav .w{position:relative;z-index:1}
+.nav.sol{background:radial-gradient(ellipse 50% 140% at 46% -40%,rgba(255,255,255,.55),transparent 70%),linear-gradient(180deg,rgba(243,239,230,.95),rgba(232,226,213,.95))}
+.nav.ondk{background:radial-gradient(ellipse 50% 140% at 46% -40%,rgba(243,239,230,.16),transparent 70%),linear-gradient(180deg,rgba(50,60,55,.92),rgba(30,38,34,.94))}
+.nav.sol::before{opacity:.5}.nav.ondk::before{opacity:.6}
 
 /* problem */
 .pb{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(30px,5vw,70px);align-items:center}
