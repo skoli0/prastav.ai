@@ -109,7 +109,6 @@ img{display:block;max-width:100%}
 .js .rv{opacity:0;transform:translateY(18px);transition:opacity .7s cubic-bezier(.2,.7,.2,1) var(--rd,0s),transform .7s cubic-bezier(.2,.7,.2,1) var(--rd,0s)}
 .js .rv.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}}
-
 /* film grain over the whole site; a soft light from the top that fades darker on the green sections and the cover */
 :root{--grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .5 0 0 0 0 .5 0 0 0 1.6 -.3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 body::after{content:'';position:fixed;inset:0;z-index:100;pointer-events:none;background-image:var(--grain);background-size:360px;mix-blend-mode:overlay;opacity:.42}
@@ -122,6 +121,10 @@ body::after{content:'';position:fixed;inset:0;z-index:100;pointer-events:none;ba
 .nav.sol{background:radial-gradient(ellipse 50% 140% at 46% -40%,rgba(255,255,255,.55),transparent 70%),linear-gradient(180deg,rgba(243,239,230,.95),rgba(232,226,213,.95))}
 .nav.ondk{background:radial-gradient(ellipse 50% 140% at 46% -40%,rgba(243,239,230,.16),transparent 70%),linear-gradient(180deg,rgba(50,60,55,.92),rgba(30,38,34,.94))}
 .nav.sol::before{opacity:.5}.nav.ondk::before{opacity:.6}
+/* over the hero image: a dark band behind the menu so links stay readable */
+.nav:not(.sol):not(.ondk){background:linear-gradient(180deg,rgba(20,26,23,.42) 0%,rgba(20,26,23,.2) 60%,rgba(20,26,23,0) 100%)}
+.nav:not(.sol):not(.ondk) .links a{opacity:.96;font-weight:500;text-shadow:0 1px 12px rgba(20,26,23,.95),0 0 3px rgba(20,26,23,.85)}
+.nav:not(.sol):not(.ondk) .links a:hover,.nav:not(.sol):not(.ondk) .links a.on{opacity:1}
 
 /* problem */
 .pb{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(30px,5vw,70px);align-items:center}
